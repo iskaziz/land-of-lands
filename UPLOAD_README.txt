@@ -1,0 +1,2 @@
+LAND OF LANDS 1.0.0-rc.1
+Extract all contents to a static HTTPS host. For GitHub Pages, after approval, upload all contents at the root, keep assets/ intact, and configure Pages for the appropriate branch/root. Do not double-click index.html; a web server is required. This is a release candidate, not a verified production release. The source ZIP is separate. Read ASSET_CREDITS.md before publishing.

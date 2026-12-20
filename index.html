@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#28382d"><title>Land of Lands</title>  <script type="module" crossorigin src="./assets/index-B00n2v4J.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Qr6e0qbh.css">
+</head><body>
+<canvas id="game" tabindex="0" aria-label="Land of Lands game world"></canvas>
+<div id="loading"><div class="brand"><span>LAND OF</span><strong>LANDS</strong><small>THE WOODLAND VILLAGE</small></div><div class="loading-track"><i id="progress"></i></div><p id="load-msg">Gathering the world…</p><button id="enter" hidden>Enter the village</button></div>
+<div id="hud" hidden>
+ <div class="status"><div class="vital"><span>♥</span><div class="meter life"><i id="life"></i></div><b id="life-n">100</b></div><div class="vital"><span>ϟ</span><div class="meter stamina"><i id="stamina"></i></div><b id="stamina-n">100</b></div></div>
+ <div class="top-left"><button id="view" aria-label="Switch camera" title="Switch camera (C)">◈ <span>Third person</span></button><button id="menu" aria-label="Settings" title="Settings">⚙</button></div>
+ <div id="location" aria-live="polite"></div><div id="prompt" aria-live="polite"></div><div id="toast" role="status"></div>
+ <div class="equipment"><div class="slots" id="slots"></div><div class="experience"><b id="level">LV 1</b><div class="meter xp"><i id="xp"></i></div><span id="xp-n">0 / 100</span></div></div>
+ <div class="touch"><div id="stick"><i></i></div><button id="touch-run" aria-label="Run">↟</button><button id="touch-action" aria-label="Interact or attack">✦</button></div>
+ <div id="panel" hidden><h2>Pause</h2><p>WASD / arrows to move · drag to look · C to switch cameras · E to interact · Space to attack · Shift to run · 1–8 equipment.</p><p>Isometric: tap or click a path or target. Mobile: drag the movement pad and tap action.</p><div class="options"><button id="resume">Resume</button><button id="save">Save game</button><button id="load">Load game</button><button id="sound">Sound: on</button><button id="quality">Quality: auto</button><button id="credits">Credits</button></div><div id="credit-list" hidden></div></div>
+</div></body></html>

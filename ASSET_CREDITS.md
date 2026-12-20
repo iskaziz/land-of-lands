@@ -1,0 +1,57 @@
+# Third-party mesh credits
+Free low-poly Polyfork GLB mesh files used under CC BY 4.0. Licence: https://creativecommons.org/licenses/by/4.0/ ; https://polyfork.dev/licensing . No endorsement implied. Original meshes only, with custom action clips as indicated and derived window glass overlay geometry. Gzip is transport packaging, not artistic modification. Original SHA-256 recorded for modified files.
+| Asset | Source | Modification |
+|---|---|---|
+| anvil-1286cb | [Polyfork](https://polyfork.dev/asset/anvil-1286cb) | None to raw mesh |
+| barrel-aadc94 | [Polyfork](https://polyfork.dev/asset/barrel-aadc94) | None to raw mesh |
+| blacksmith-forge-09fa85 | [Polyfork](https://polyfork.dev/asset/blacksmith-forge-09fa85) | None to raw mesh |
+| bush-8bb596 | [Polyfork](https://polyfork.dev/asset/bush-8bb596) | None to raw mesh |
+| flower-planter-500ed2 | [Polyfork](https://polyfork.dev/asset/flower-planter-500ed2) | None to raw mesh |
+| grass-tuft-5ccff0 | [Polyfork](https://polyfork.dev/asset/grass-tuft-5ccff0) | None to raw mesh |
+| haystack-77b0dd | [Polyfork](https://polyfork.dev/asset/haystack-77b0dd) | None to raw mesh |
+| lamp-post-c9e409 | [Polyfork](https://polyfork.dev/asset/lamp-post-c9e409) | None to raw mesh |
+| low-stone-wall-8a8ea3 | [Polyfork](https://polyfork.dev/asset/low-stone-wall-8a8ea3) | None to raw mesh |
+| market-stall-94937d | [Polyfork](https://polyfork.dev/asset/market-stall-94937d) | None to raw mesh |
+| oak-tree-50ee7c | [Polyfork](https://polyfork.dev/asset/oak-tree-50ee7c) | None to raw mesh |
+| orchard-apple-tree-b21f85 | [Polyfork](https://polyfork.dev/asset/orchard-apple-tree-b21f85) | None to raw mesh |
+| path-stone-a-aead48 | [Polyfork](https://polyfork.dev/asset/path-stone-a-aead48) | None to raw mesh |
+| path-stone-b-6ed75c | [Polyfork](https://polyfork.dev/asset/path-stone-b-6ed75c) | None to raw mesh |
+| quench-barrel-0c78fd | [Polyfork](https://polyfork.dev/asset/quench-barrel-0c78fd) | None to raw mesh |
+| signpost-8287c3 | [Polyfork](https://polyfork.dev/asset/signpost-8287c3) | None to raw mesh |
+| small-rock-d43710 | [Polyfork](https://polyfork.dev/asset/small-rock-d43710) | None to raw mesh |
+| stone-chapel-03e774 | [Polyfork](https://polyfork.dev/asset/stone-chapel-03e774) | None to raw mesh |
+| thatched-cottage-0e63f5 | [Polyfork](https://polyfork.dev/asset/thatched-cottage-0e63f5) | None to raw mesh |
+| tree-stump-8c0513 | [Polyfork](https://polyfork.dev/asset/tree-stump-8c0513) | None to raw mesh |
+| two-story-house-40f6dc | [Polyfork](https://polyfork.dev/asset/two-story-house-40f6dc) | None to raw mesh |
+| village-tavern-4e94e3 | [Polyfork](https://polyfork.dev/asset/village-tavern-4e94e3) | None to raw mesh |
+| village-well-f8e361 | [Polyfork](https://polyfork.dev/asset/village-well-f8e361) | None to raw mesh |
+| wall-torch-sconce-6ddb52 | [Polyfork](https://polyfork.dev/asset/wall-torch-sconce-6ddb52) | None to raw mesh |
+| watchtower-140f78 | [Polyfork](https://polyfork.dev/asset/watchtower-140f78) | None to raw mesh |
+| water-trough-318ee1 | [Polyfork](https://polyfork.dev/asset/water-trough-318ee1) | None to raw mesh |
+| wheat-plant-7f29a1 | [Polyfork](https://polyfork.dev/asset/wheat-plant-7f29a1) | None to raw mesh |
+| wooden-cart-bf83d8 | [Polyfork](https://polyfork.dev/asset/wooden-cart-bf83d8) | None to raw mesh |
+| wooden-crate-b9c96a | [Polyfork](https://polyfork.dev/asset/wooden-crate-b9c96a) | None to raw mesh |
+| wooden-fence-3d8ee7 | [Polyfork](https://polyfork.dev/asset/wooden-fence-3d8ee7) | None to raw mesh |
+| wooden-gate-0e001c | [Polyfork](https://polyfork.dev/asset/wooden-gate-0e001c) | None to raw mesh |
+| tall-pine-tree-ab4108 | [Polyfork](https://polyfork.dev/asset/tall-pine-tree-ab4108) | None to raw mesh |
+| broadleaf-oak-997c22 | [Polyfork](https://polyfork.dev/asset/broadleaf-oak-997c22) | None to raw mesh |
+| fern-plant-1559b8 | [Polyfork](https://polyfork.dev/asset/fern-plant-1559b8) | None to raw mesh |
+| fallen-log-1685fb | [Polyfork](https://polyfork.dev/asset/fallen-log-1685fb) | None to raw mesh |
+| large-boulder-a29b99 | [Polyfork](https://polyfork.dev/asset/large-boulder-a29b99) | None to raw mesh |
+| medium-rock-e08405 | [Polyfork](https://polyfork.dev/asset/medium-rock-e08405) | None to raw mesh |
+| round-bush-cd2ac0 | [Polyfork](https://polyfork.dev/asset/round-bush-cd2ac0) | None to raw mesh |
+| wildflower-68d3a1 | [Polyfork](https://polyfork.dev/asset/wildflower-68d3a1) | None to raw mesh |
+| split-log-bench-289780 | [Polyfork](https://polyfork.dev/asset/split-log-bench-289780) | None to raw mesh |
+| stone-ring-campfire-8a0c6f | [Polyfork](https://polyfork.dev/asset/stone-ring-campfire-8a0c6f) | None to raw mesh |
+| black-smith-base | [Polyfork](https://polyfork.dev/asset/black-smith-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| human-mage-base | [Polyfork](https://polyfork.dev/asset/human-mage-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| gnome-warrior-base | [Polyfork](https://polyfork.dev/asset/gnome-warrior-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| dwarf-priest-base | [Polyfork](https://polyfork.dev/asset/dwarf-priest-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| human-warrior-base | [Polyfork](https://polyfork.dev/asset/human-warrior-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| human-knight-base | [Polyfork](https://polyfork.dev/asset/human-knight-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| fairy-tale-princess-base | [Polyfork](https://polyfork.dev/asset/fairy-tale-princess-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| goblin-2461c8 | [Polyfork](https://polyfork.dev/asset/goblin-2461c8) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| human-assassin-base | [Polyfork](https://polyfork.dev/asset/human-assassin-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+| iridescent-treegolem-base | [Polyfork](https://polyfork.dev/asset/iridescent-treegolem-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
+
+Original game composition, placement, navigation, paving textures, procedural audio and sword mesh are newly authored for LAND OF LANDS. No previous LAND OF gameplay code imported.
