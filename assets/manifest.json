@@ -2841,5 +2841,20 @@
     ],
     "original_sha256": "101c54edac9f8c5c7d3f3200d42af69addbfeeef38dbd9d92675ed3d8967cbaf",
     "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+  },
+  {
+    "id": "medieval-village-original-baked",
+    "file": "medieval-village-original-baked.glb",
+    "url": "https://polyfork.dev/kit/medieval-village-kit-ca0b43",
+    "page": "https://polyfork.dev/kit/medieval-village-kit-ca0b43",
+    "license": "CC BY 4.0 (free low-poly whole-kit GLB; Polyfork credit and changes recorded)",
+    "size": 12961096,
+    "sha256": "0baae87ab2821d9f7d072bba3daf9c4e7596d3f779b52e4077f0d0e04944fca5",
+    "originalSha256": "ac35d4517721c0124d9de5292ada28ed1eb34015a11e2d8c454c4a1b23ecd8e6",
+    "nodes": 38,
+    "skins": 0,
+    "animations": [],
+    "joints": [],
+    "modification": "Static mesh batching; two demo people omitted; original scenery positions, vertex colours and materials retained."
   }
 ]
