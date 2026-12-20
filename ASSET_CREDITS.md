@@ -55,3 +55,9 @@ Free low-poly Polyfork GLB mesh files used under CC BY 4.0. Licence: https://cre
 | iridescent-treegolem-base | [Polyfork](https://polyfork.dev/asset/iridescent-treegolem-base) | Added original keyframed action clips; original locomotion clips preserved; no external animation content. |
 
 Original game composition, placement, navigation, paving textures, procedural audio and sword mesh are newly authored for LAND OF LANDS. No previous LAND OF gameplay code imported.
+
+## Original Medieval Village composition
+
+[Medieval Village Kit](https://polyfork.dev/kit/medieval-village-kit-ca0b43) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The free low-poly whole-kit GLB is explicitly included under this licence (https://polyfork.dev/licensing). The source archive catalogue identifies this complete 60-part kit. The baked copy retains the authored placement, colours, transforms and material parameters of 557 scenery roots. Two demo NPCs were omitted; static geometry was spatially batched and exact duplicate vertices welded. Game NPCs, forest, garden, clearing, gameplay, sound and window-glow overlays are additions. No HD files or Polyfork .mjs source modules are distributed. Original and baked hashes are recorded in the manifest.
+
+The source package's reference/Polyfork_Medieval_Village_Original.glb is the unchanged, free low-poly composed kit, attributed under the same CC BY 4.0 licence. It is not included in the deployed runtime; it is provided for editing and reproducible baking.
