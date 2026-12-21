@@ -61,3 +61,23 @@ Original game composition, placement, navigation, paving textures, procedural au
 [Medieval Village Kit](https://polyfork.dev/kit/medieval-village-kit-ca0b43) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The free low-poly whole-kit GLB is explicitly included under this licence (https://polyfork.dev/licensing). The source archive catalogue identifies this complete 60-part kit. The baked copy retains the authored placement, colours, transforms and material parameters of 557 scenery roots. Two demo NPCs were omitted; static geometry was spatially batched and exact duplicate vertices welded. Game NPCs, forest, garden, clearing, gameplay, sound and window-glow overlays are additions. No HD files or Polyfork .mjs source modules are distributed. Original and baked hashes are recorded in the manifest.
 
 The source package's reference/Polyfork_Medieval_Village_Original.glb is the unchanged, free low-poly composed kit, attributed under the same CC BY 4.0 licence. It is not included in the deployed runtime; it is provided for editing and reproducible baking.
+
+## v1.1 additions
+
+Native low-poly assets from the provided Polyfork archive; all wildlife retains its original skeletal animation clips.
+
+| Asset | Source | Modification |
+|---|---|---|
+| forest-deer-fe648d | [Polyfork](https://polyfork.dev/asset/forest-deer-fe648d) | None to raw mesh |
+| forest-rabbit-ea2da0 | [Polyfork](https://polyfork.dev/asset/forest-rabbit-ea2da0) | None to raw mesh |
+| red-fox-5c3bc0 | [Polyfork](https://polyfork.dev/asset/red-fox-5c3bc0) | None to raw mesh |
+| butterfly-base | [Polyfork](https://polyfork.dev/asset/butterfly-base) | None to raw mesh |
+| firefly-base | [Polyfork](https://polyfork.dev/asset/firefly-base) | None to raw mesh |
+| young-pine-0d7695 | [Polyfork](https://polyfork.dev/asset/young-pine-0d7695) | None to raw mesh |
+| mushroom-cluster-f2e3ba | [Polyfork](https://polyfork.dev/asset/mushroom-cluster-f2e3ba) | None to raw mesh |
+| white-clover-plant-6ed185 | [Polyfork](https://polyfork.dev/asset/white-clover-plant-6ed185) | None to raw mesh |
+| meadow-grass-plant-7085e0 | [Polyfork](https://polyfork.dev/asset/meadow-grass-plant-7085e0) | None to raw mesh |
+| fallen-oak-leaf-5b15fe | [Polyfork](https://polyfork.dev/asset/fallen-oak-leaf-5b15fe) | None to raw mesh |
+| moss-cushion-2eabef | [Polyfork](https://polyfork.dev/asset/moss-cushion-2eabef) | None to raw mesh |
+
+Ten character/enemy rigs received refreshed original action clips, including two quick slashes, long attack, jump and landing, and role-specific gestures. The player’s existing dagger attachment is hidden at runtime.

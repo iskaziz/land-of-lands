@@ -1,2 +1,2 @@
-LAND OF LANDS v1.0 RC Final
-Extract this ZIP and upload its CONTENTS into the existing GitHub Pages source root. Replace index.html and merge assets/. Keep .nojekyll, credits and licence. Existing save progression stays compatible; an old position outside the smaller village is moved to the valid start. Do not upload the source ZIP as a static build. Keep the working RC1 build available for rollback. Physical-device and creative approval are still required before calling the release production-final.
+LAND OF LANDS v1.1 RC1
+Extract and upload the contents to your existing GitHub Pages publishing root. Keep paths unchanged. Retain the v1.0 RC Final package as rollback. Test on your actual device after deployment.
