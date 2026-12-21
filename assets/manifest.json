@@ -542,20 +542,31 @@
     "url": "https://polyfork.dev/cdn/black-smith-base.glb",
     "page": "https://polyfork.dev/asset/black-smith-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1524680,
-    "sha256": "3b86f15368002726a206e0f68110ac9a5f114dfc66b904d8e4790c49dd6a2fdc",
+    "size": 1676300,
+    "sha256": "b9797133bf325df2febe5ab7af3bb898e3ae706f6409caad46388b92af5aac9c",
     "nodes": 32,
     "skins": 9,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -776,7 +787,7 @@
       ]
     ],
     "original_sha256": "24689499d82076145599f556181acf1f71183bdd8cf838d329655187dfdd8155",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "human-mage-base",
@@ -784,20 +795,31 @@
     "url": "https://polyfork.dev/cdn/human-mage-base.glb",
     "page": "https://polyfork.dev/asset/human-mage-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1583504,
-    "sha256": "d49a8f2250f32435d8e9a7c389187652df9494d436831ef16103eba3c5fe820d",
+    "size": 1735204,
+    "sha256": "6b2ba1788fbaf20dc8443a1ae5a59b6a7a846d09ab071ca089d3d630aa6116fe",
     "nodes": 38,
     "skins": 11,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -1066,7 +1088,7 @@
       ]
     ],
     "original_sha256": "549a5d3352620365105d4927e6f4639578e2153eaa2dc84fcfb8e52c544660a7",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "gnome-warrior-base",
@@ -1074,20 +1096,31 @@
     "url": "https://polyfork.dev/cdn/gnome-warrior-base.glb",
     "page": "https://polyfork.dev/asset/gnome-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1639540,
-    "sha256": "6583908524b96d6fddf2cb8afab4612b970e9d6031dc2a36eda02eabc8dcdb8b",
+    "size": 1791136,
+    "sha256": "c700ab66c9a274f840b8ba7b9134b39a325a8fa50cbb22d30265970af123e5b7",
     "nodes": 35,
     "skins": 6,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -1236,7 +1269,7 @@
       ]
     ],
     "original_sha256": "608d0182ed4d1c0836fdf11e0f97533605da1157823d06739b7d87bc1cc91960",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "dwarf-priest-base",
@@ -1244,20 +1277,31 @@
     "url": "https://polyfork.dev/cdn/dwarf-priest-base.glb",
     "page": "https://polyfork.dev/asset/dwarf-priest-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1671568,
-    "sha256": "7ef0f6ae0fd440cd22c51166ac7e68997b27da3df58d30ed346de15e1ea71262",
+    "size": 1823200,
+    "sha256": "6b76ce11119418c7a564e5115ec1d85cc83a40eba60d592ad5af5b436971ee41",
     "nodes": 40,
     "skins": 8,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -1454,7 +1498,7 @@
       ]
     ],
     "original_sha256": "9d32724ecf9a8d6acfd8ba7e5435681526d93f768b962e2a6b737238096ce737",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "human-warrior-base",
@@ -1462,20 +1506,31 @@
     "url": "https://polyfork.dev/cdn/human-warrior-base.glb",
     "page": "https://polyfork.dev/asset/human-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1674404,
-    "sha256": "e3eb4f763bd4f4c570864735ede95ab3820007ecacaa88543a70285207ad0a4b",
+    "size": 1826092,
+    "sha256": "2a54aab593b5d079af2ab59fff26cb7da04802a358e9eb108c61c255aba526b5",
     "nodes": 39,
     "skins": 10,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -1720,7 +1775,7 @@
       ]
     ],
     "original_sha256": "e33f3418a1030cdcfbe4839141fa7ceccce30174db3a9b40aaac7bc97bd32a6a",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "human-knight-base",
@@ -1728,20 +1783,31 @@
     "url": "https://polyfork.dev/cdn/human-knight-base.glb",
     "page": "https://polyfork.dev/asset/human-knight-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1680484,
-    "sha256": "14cc1254957f492ceced909fbbf7b21202e31c714e83338fac20ecb6318e146c",
+    "size": 1832116,
+    "sha256": "a41e32a353513ddecb58c3773dfe4ed000ae35c2544bb363c253169104079285",
     "nodes": 38,
     "skins": 9,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -1962,7 +2028,7 @@
       ]
     ],
     "original_sha256": "ee1c71d92c20499f1594314ac551d2282d4b76d618e7dd6c72077f0b229225bc",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "fairy-tale-princess-base",
@@ -1970,20 +2036,31 @@
     "url": "https://polyfork.dev/cdn/fairy-tale-princess-base.glb",
     "page": "https://polyfork.dev/asset/fairy-tale-princess-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1521008,
-    "sha256": "0cd09b7f221b2180d76e37635e6de34071f93ac0e75d7c74065bbd38223d9375",
+    "size": 1672592,
+    "sha256": "704433db1e474ebfd50ab0e3f94542a94501b096317f811bbfd7776309408331",
     "nodes": 29,
     "skins": 6,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -2132,7 +2209,7 @@
       ]
     ],
     "original_sha256": "1d9d228b3041a095418e920a8eb845ca53d2f211d923529cae7a8c6fd044d0a5",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "goblin-2461c8",
@@ -2140,20 +2217,31 @@
     "url": "https://polyfork.dev/cdn/goblin-2461c8.glb",
     "page": "https://polyfork.dev/asset/goblin-2461c8",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 919176,
-    "sha256": "f3c05610110c8527748997732ef3f68e5cdf2c2a3e64d3f58d2d05fa49269204",
+    "size": 1001240,
+    "sha256": "9b49c0aa96e52e20ae291efe678991412dca90ec3fc429904f94cdfef1607245",
     "nodes": 45,
     "skins": 6,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -2356,7 +2444,7 @@
       ]
     ],
     "original_sha256": "d1694b065cf39ab2af8cf563b4e36ba42b761e59ac4575eb5d948b81c12ce2a0",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "human-assassin-base",
@@ -2364,20 +2452,31 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1599800,
-    "sha256": "444a64a70c9559576efde955c1b9b017e8564c032b202dc2846cf177fe9e255a",
+    "size": 1751540,
+    "sha256": "7008a9de5b552c25a389012ea6b95726486532f12a9cec9b3207756c56bf43eb",
     "nodes": 41,
     "skins": 15,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -2742,7 +2841,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
   },
   {
     "id": "iridescent-treegolem-base",
@@ -2750,20 +2849,31 @@
     "url": "https://polyfork.dev/cdn/iridescent-treegolem-base.glb",
     "page": "https://polyfork.dev/asset/iridescent-treegolem-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1453984,
-    "sha256": "0b0f8a6f4f61ae876d89a763c20f5157724a7c4efadc15b02cd365319cd055c7",
+    "size": 1605532,
+    "sha256": "9c1a30f76116484d9487a0a442252575ec5e3aaaa24fdb2c3be2dad2da400e12",
     "nodes": 26,
     "skins": 3,
     "animations": [
       "Idle",
       "Walk",
       "Run",
-      "Attack",
       "Interact",
       "Work",
       "Hit",
       "Defeat",
-      "Equip"
+      "Equip",
+      "Attack",
+      "Attack2",
+      "LongAttack",
+      "Jump",
+      "Land",
+      "LookAround",
+      "Talk",
+      "Wave",
+      "Hammer",
+      "Pray",
+      "Cast",
+      "Guard"
     ],
     "joints": [
       [
@@ -2840,7 +2950,328 @@
       ]
     ],
     "original_sha256": "101c54edac9f8c5c7d3f3200d42af69addbfeeef38dbd9d92675ed3d8967cbaf",
-    "modifications": "Added original keyframed action clips; original locomotion clips preserved; no external animation content."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures."
+  },
+  {
+    "id": "forest-deer-fe648d",
+    "file": "forest-deer-fe648d.glb",
+    "url": "https://polyfork.dev/cdn/forest-deer-fe648d.glb",
+    "page": "https://polyfork.dev/asset/forest-deer-fe648d",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 1423332,
+    "sha256": "9aa7e2c706a66ff9baef95b464c854e15e62830ad7911625741e6526424e9bb6",
+    "nodes": 28,
+    "skins": 1,
+    "animations": [
+      "Walk",
+      "Idle",
+      "Run"
+    ],
+    "joints": [
+      [
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "Jaw",
+        "LeftEar",
+        "RightEar",
+        "Tail",
+        "TailTip",
+        "LeftFrontUpLeg",
+        "LeftFrontElbow",
+        "LeftFrontLeg",
+        "LeftFrontFoot",
+        "RightFrontUpLeg",
+        "RightFrontElbow",
+        "RightFrontLeg",
+        "RightFrontFoot",
+        "LeftHindUpLeg",
+        "LeftHindLeg",
+        "LeftHindHock",
+        "LeftHindFoot",
+        "RightHindUpLeg",
+        "RightHindLeg",
+        "RightHindHock",
+        "RightHindFoot"
+      ]
+    ]
+  },
+  {
+    "id": "forest-rabbit-ea2da0",
+    "file": "forest-rabbit-ea2da0.glb",
+    "url": "https://polyfork.dev/cdn/forest-rabbit-ea2da0.glb",
+    "page": "https://polyfork.dev/asset/forest-rabbit-ea2da0",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 1216088,
+    "sha256": "f700ac3cc9b03fae5559bec4039fdff3434b25e3ff8839614b57938b1fadd6d9",
+    "nodes": 28,
+    "skins": 1,
+    "animations": [
+      "Walk",
+      "Idle",
+      "Run"
+    ],
+    "joints": [
+      [
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "Jaw",
+        "LeftEar",
+        "RightEar",
+        "Tail",
+        "TailTip",
+        "LeftFrontUpLeg",
+        "LeftFrontElbow",
+        "LeftFrontLeg",
+        "LeftFrontFoot",
+        "RightFrontUpLeg",
+        "RightFrontElbow",
+        "RightFrontLeg",
+        "RightFrontFoot",
+        "LeftHindUpLeg",
+        "LeftHindLeg",
+        "LeftHindHock",
+        "LeftHindFoot",
+        "RightHindUpLeg",
+        "RightHindLeg",
+        "RightHindHock",
+        "RightHindFoot"
+      ]
+    ]
+  },
+  {
+    "id": "red-fox-5c3bc0",
+    "file": "red-fox-5c3bc0.glb",
+    "url": "https://polyfork.dev/cdn/red-fox-5c3bc0.glb",
+    "page": "https://polyfork.dev/asset/red-fox-5c3bc0",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 1399480,
+    "sha256": "aae86226365f2b645867a76c9cb9aae67f98d4cae4b51f7736fb86eae0a23165",
+    "nodes": 28,
+    "skins": 1,
+    "animations": [
+      "Walk",
+      "Idle",
+      "Run"
+    ],
+    "joints": [
+      [
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "Jaw",
+        "LeftEar",
+        "RightEar",
+        "Tail",
+        "TailTip",
+        "LeftFrontUpLeg",
+        "LeftFrontElbow",
+        "LeftFrontLeg",
+        "LeftFrontFoot",
+        "RightFrontUpLeg",
+        "RightFrontElbow",
+        "RightFrontLeg",
+        "RightFrontFoot",
+        "LeftHindUpLeg",
+        "LeftHindLeg",
+        "LeftHindHock",
+        "LeftHindFoot",
+        "RightHindUpLeg",
+        "RightHindLeg",
+        "RightHindHock",
+        "RightHindFoot"
+      ]
+    ]
+  },
+  {
+    "id": "butterfly-base",
+    "file": "butterfly-base.glb",
+    "url": "https://polyfork.dev/cdn/butterfly-base.glb",
+    "page": "https://polyfork.dev/asset/butterfly-base",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 2037512,
+    "sha256": "fcf143a5a96f8953ec34e395efb4695fa0c549cb8a92804c18afa579e50aeafe",
+    "nodes": 28,
+    "skins": 1,
+    "animations": [
+      "Idle",
+      "Fly",
+      "Fly fast"
+    ],
+    "joints": [
+      [
+        "Hips",
+        "Head",
+        "Proboscis",
+        "LeftAntenna",
+        "LeftAntennaClub",
+        "RightAntenna",
+        "RightAntennaClub",
+        "Abdomen1",
+        "Abdomen2",
+        "Abdomen3",
+        "LeftForeWing",
+        "LeftHindWing",
+        "RightForeWing",
+        "RightHindWing",
+        "LeftLeg2Hip",
+        "LeftLeg2Knee",
+        "LeftLeg2Tip",
+        "LeftLeg3Hip",
+        "LeftLeg3Knee",
+        "LeftLeg3Tip",
+        "RightLeg2Hip",
+        "RightLeg2Knee",
+        "RightLeg2Tip",
+        "RightLeg3Hip",
+        "RightLeg3Knee",
+        "RightLeg3Tip"
+      ]
+    ]
+  },
+  {
+    "id": "firefly-base",
+    "file": "firefly-base.glb",
+    "url": "https://polyfork.dev/cdn/firefly-base.glb",
+    "page": "https://polyfork.dev/asset/firefly-base",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 1836564,
+    "sha256": "dc6ef1f8eae04a87c84c02f04a95f9324ac139051333cfdd680a29c05316c1bb",
+    "nodes": 36,
+    "skins": 1,
+    "animations": [
+      "Idle",
+      "Fly",
+      "Fly fast"
+    ],
+    "joints": [
+      [
+        "Hips",
+        "Head",
+        "Abdomen",
+        "LeftAntenna",
+        "LeftAntennaTip",
+        "LeftMandible",
+        "RightAntenna",
+        "RightAntennaTip",
+        "RightMandible",
+        "LeftForeWing",
+        "LeftHindWing",
+        "LeftHindWingFold",
+        "RightForeWing",
+        "RightHindWing",
+        "RightHindWingFold",
+        "LeftLeg1Hip",
+        "LeftLeg1Knee",
+        "LeftLeg1Tip",
+        "LeftLeg2Hip",
+        "LeftLeg2Knee",
+        "LeftLeg2Tip",
+        "LeftLeg3Hip",
+        "LeftLeg3Knee",
+        "LeftLeg3Tip",
+        "RightLeg1Hip",
+        "RightLeg1Knee",
+        "RightLeg1Tip",
+        "RightLeg2Hip",
+        "RightLeg2Knee",
+        "RightLeg2Tip",
+        "RightLeg3Hip",
+        "RightLeg3Knee",
+        "RightLeg3Tip"
+      ]
+    ]
+  },
+  {
+    "id": "young-pine-0d7695",
+    "file": "young-pine-0d7695.glb",
+    "url": "https://polyfork.dev/cdn/young-pine-0d7695.glb",
+    "page": "https://polyfork.dev/asset/young-pine-0d7695",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 32212,
+    "sha256": "e85c0c4ebbd855ecc04d2487c14e42870b44ae034358bb9dccc3ff7059bc93d2",
+    "nodes": 2,
+    "skins": 0,
+    "animations": [],
+    "joints": []
+  },
+  {
+    "id": "mushroom-cluster-f2e3ba",
+    "file": "mushroom-cluster-f2e3ba.glb",
+    "url": "https://polyfork.dev/cdn/mushroom-cluster-f2e3ba.glb",
+    "page": "https://polyfork.dev/asset/mushroom-cluster-f2e3ba",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 63472,
+    "sha256": "dd9deccdd8d3e669d2224bcab156515fa250974c46a23e4cf2e3316ec00072a8",
+    "nodes": 9,
+    "skins": 0,
+    "animations": [],
+    "joints": []
+  },
+  {
+    "id": "white-clover-plant-6ed185",
+    "file": "white-clover-plant-6ed185.glb",
+    "url": "https://polyfork.dev/cdn/white-clover-plant-6ed185.glb",
+    "page": "https://polyfork.dev/asset/white-clover-plant-6ed185",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 112224,
+    "sha256": "76d275846934db977637adb4c8a419064a3b77396a3017a7dd74dc92da0bfa9c",
+    "nodes": 18,
+    "skins": 0,
+    "animations": [
+      "tick"
+    ],
+    "joints": []
+  },
+  {
+    "id": "meadow-grass-plant-7085e0",
+    "file": "meadow-grass-plant-7085e0.glb",
+    "url": "https://polyfork.dev/cdn/meadow-grass-plant-7085e0.glb",
+    "page": "https://polyfork.dev/asset/meadow-grass-plant-7085e0",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 123064,
+    "sha256": "eba90f55662422abe84b46d8aadd2833a7c3b357b8493e0b1e55bef8b91e5469",
+    "nodes": 22,
+    "skins": 0,
+    "animations": [
+      "tick"
+    ],
+    "joints": []
+  },
+  {
+    "id": "fallen-oak-leaf-5b15fe",
+    "file": "fallen-oak-leaf-5b15fe.glb",
+    "url": "https://polyfork.dev/cdn/fallen-oak-leaf-5b15fe.glb",
+    "page": "https://polyfork.dev/asset/fallen-oak-leaf-5b15fe",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 75260,
+    "sha256": "80cdb405855f5ba1ed43a5fe259daf85f828469301d675c06d6261e00773bffc",
+    "nodes": 2,
+    "skins": 0,
+    "animations": [],
+    "joints": []
+  },
+  {
+    "id": "moss-cushion-2eabef",
+    "file": "moss-cushion-2eabef.glb",
+    "url": "https://polyfork.dev/cdn/moss-cushion-2eabef.glb",
+    "page": "https://polyfork.dev/asset/moss-cushion-2eabef",
+    "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
+    "size": 218296,
+    "sha256": "00fec518cf2711fad65ae166381a188d82f50be19b051b619bac69e0cf3ded92",
+    "nodes": 43,
+    "skins": 0,
+    "animations": [
+      "tick"
+    ],
+    "joints": []
   },
   {
     "id": "medieval-village-original-baked",
@@ -2848,13 +3279,13 @@
     "url": "https://polyfork.dev/kit/medieval-village-kit-ca0b43",
     "page": "https://polyfork.dev/kit/medieval-village-kit-ca0b43",
     "license": "CC BY 4.0 (free low-poly whole-kit GLB; Polyfork credit and changes recorded)",
-    "size": 12961096,
-    "sha256": "0baae87ab2821d9f7d072bba3daf9c4e7596d3f779b52e4077f0d0e04944fca5",
+    "size": 12963320,
+    "sha256": "b776fca59a1c113e87daa2eabe202c77537161a5d3672aa4490d1aa419550908",
     "originalSha256": "ac35d4517721c0124d9de5292ada28ed1eb34015a11e2d8c454c4a1b23ecd8e6",
-    "nodes": 38,
+    "nodes": 40,
     "skins": 0,
     "animations": [],
     "joints": [],
-    "modification": "Static mesh batching; two demo people omitted; original scenery positions, vertex colours and materials retained."
+    "modification": "Static mesh batching; two demo people omitted; original sails and pond separated into named render batches for runtime animation; original scenery positions, vertex colours and materials retained."
   }
 ]
