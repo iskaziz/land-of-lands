@@ -1,2 +1,5 @@
-LAND OF LANDS v1.6.0 — World Interaction & Animation
-Extract this archive. Upload its contents (not the enclosing archive or folder) to the existing published GitHub Pages root. Preserve assets/ and .nojekyll. Do not change existing Pages configuration. Keep v1.5 for rollback. After publishing, allow Pages to rebuild and hard refresh. Save format v1 remains compatible.
+LAND OF LANDS V1.7.0 — Static GitHub Pages build
+Extract all files into the existing published root, preserving assets/ and .nojekyll.
+Do not upload source or node_modules into the public directory.
+Retain V1.6 WEB_UPLOAD for rollback; only remove obsolete hashed bundles once the new build is live.
+No public deployment has been performed. Existing save schema v1 retained.
