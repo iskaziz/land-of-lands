@@ -1,6 +1,6 @@
-LAND OF LANDS v1.2 RC Final (1.2.0)
-Extract this archive at the existing published GitHub Pages root, replacing index.html and assets.
-Retain the current Pages configuration, relative paths and .nojekyll.
+LAND OF LANDS v1.3.0
+Extract this archive at the existing GitHub Pages published root, replacing index.html and assets.
+Keep the relative paths, Pages configuration and .nojekyll.
 Do not upload SOURCE ZIP contents as the playable site.
-Retain the known-working RC2 release for rollback. Hard refresh after publishing.
-Confirm asset redistribution permission; read ASSET_CREDITS.md.
+Retain your known-working v1.2 RC Final build for rollback. Hard refresh and test startup after uploading.
+Confirm the redistribution permissions in ASSET_CREDITS.md before public distribution.
