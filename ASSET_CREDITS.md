@@ -84,3 +84,6 @@ Ten character/enemy rigs received refreshed original action clips, including two
 
 ## v1.1 RC3 modifications
 The original composed kit is rebaked into 40 groups (557 scenery roots and 599 source primitives unchanged). The original windmill sail geometry is placed in its own pivoted group and the pond geometry in a separate group; neither is duplicated or replaced with third-party models. Runtime rotation, glints, flame, smoke, embers, sparks, original sword geometry, and procedural skeletal pose correction are authored for LAND OF LANDS. Character materials are cloned and adjusted at runtime; original raw character GLBs remain unchanged.
+
+## v1.1 RC Final modifications
+Additional instances of the same authorised tree and undergrowth meshes; terrain colour variation, camera and animation code, additive original wildlife gestures and synthesised soundscape changes. No new external media, models or animation libraries.
