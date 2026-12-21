@@ -1,2 +1,2 @@
-LAND OF LANDS v1.5.0 — Village Identity & Sense of Place
-Extract this archive. Upload its contents (not the enclosing ZIP/folder) to the published GitHub Pages root. Preserve assets/ and .nojekyll. Do not change existing Pages configuration. Keep v1.4 upload for rollback. After publishing, allow Pages to rebuild and hard refresh. Existing save format v1 is retained.
+LAND OF LANDS v1.6.0 — World Interaction & Animation
+Extract this archive. Upload its contents (not the enclosing archive or folder) to the existing published GitHub Pages root. Preserve assets/ and .nojekyll. Do not change existing Pages configuration. Keep v1.5 for rollback. After publishing, allow Pages to rebuild and hard refresh. Save format v1 remains compatible.
