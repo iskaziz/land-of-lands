@@ -1,5 +1,5 @@
-LAND OF LANDS v1.1 RC Final (1.1.0)
-Extract this ZIP into the existing GitHub Pages publishing root.
-The index.html and assets directory must remain together. Keep .nojekyll.
-Do not upload the ZIP as a single file; do not mix with the SOURCE ZIP.
-Keep RC3 available for rollback. Test remotely after deployment; clear stale browser cache if required.
+LAND OF LANDS v1.2.0-rc.1
+Extract contents at the published GitHub Pages root, replacing index.html and assets.
+Retain the current Pages configuration, relative paths and .nojekyll.
+Do not upload SOURCE ZIP contents as the playable site.
+Retain v1.1.1 for rollback. Hard-refresh and test startup after upload.
