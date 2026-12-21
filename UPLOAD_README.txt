@@ -1,6 +1,2 @@
-LAND OF LANDS v1.4.0
-Extract this archive at the existing GitHub Pages published root, replacing index.html and assets.
-Retain the current Pages configuration, relative asset paths and .nojekyll.
-Do not upload SOURCE ZIP contents as the playable site.
-Retain the working v1.3 static release for rollback. Hard refresh and smoke-test after publishing.
-Confirm redistribution permission for all assets; see ASSET_CREDITS.md.
+LAND OF LANDS v1.5.0 — Village Identity & Sense of Place
+Extract this archive. Upload its contents (not the enclosing ZIP/folder) to the published GitHub Pages root. Preserve assets/ and .nojekyll. Do not change existing Pages configuration. Keep v1.4 upload for rollback. After publishing, allow Pages to rebuild and hard refresh. Existing save format v1 is retained.
