@@ -90,3 +90,6 @@ Additional instances of the same authorised tree and undergrowth meshes; terrain
 
 ## v1.2 additions
 Six original low-poly assets drawn from the user's supplied Polyfork archive: duck-base, frog-base, reef-fish-base, lily-pad-86edbb, library-book-stack-double-ce8d7f, table-candle-lantern-a7b5af. Attribution and original asset hashes are recorded in the manifest; verify the user's edition and redistribution permissions before distributing. Four original interaction clips are added to existing rigs. Furnished rooms, rain rings, and simple stylised finch geometry/wing motion are original LAND OF LANDS code-generated artwork; finches are not purchased or skeletal Polyfork models.
+
+## v1.2 RC2 modifications
+The already included original Polyfork barrel, crate, planter, anvil, books and lantern meshes are reused in two playable interiors. New held book/cup meshes, architectural detail, and wildlife/lighting/audio behaviour are original code-generated additions. No new third-party model files are included in this version.
