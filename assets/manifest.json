@@ -542,8 +542,8 @@
     "url": "https://polyfork.dev/cdn/black-smith-base.glb",
     "page": "https://polyfork.dev/asset/black-smith-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1873356,
-    "sha256": "99ec9917b0081dc28b53e0db1870a14cc423a90ad9032dc904a51a19976a4601",
+    "size": 1912764,
+    "sha256": "e11605c63ac459dea7e208d48d58b466ad183f518918ddd341cb08bdceb97718",
     "nodes": 32,
     "skins": 9,
     "animations": [
@@ -581,7 +581,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -802,7 +805,7 @@
       ]
     ],
     "original_sha256": "24689499d82076145599f556181acf1f71183bdd8cf838d329655187dfdd8155",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "human-mage-base",
@@ -810,8 +813,8 @@
     "url": "https://polyfork.dev/cdn/human-mage-base.glb",
     "page": "https://polyfork.dev/asset/human-mage-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1932260,
-    "sha256": "d0ea50ce522b08f7db5fadd853259974e758ea2f9238733e8cc06ccfae682520",
+    "size": 1971664,
+    "sha256": "c0c4e55408398735a09d8b5d7782598f6cdc9aaa6ab39198baefa97356d3c910",
     "nodes": 38,
     "skins": 11,
     "animations": [
@@ -849,7 +852,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -1118,7 +1124,7 @@
       ]
     ],
     "original_sha256": "549a5d3352620365105d4927e6f4639578e2153eaa2dc84fcfb8e52c544660a7",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "gnome-warrior-base",
@@ -1126,8 +1132,8 @@
     "url": "https://polyfork.dev/cdn/gnome-warrior-base.glb",
     "page": "https://polyfork.dev/asset/gnome-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1988192,
-    "sha256": "bd423c8a3e35d9cb1bdc90fa7db3350a5ef888056a8000f33cae0ce827d3d7af",
+    "size": 2027600,
+    "sha256": "54a7867b039cb0087bb88f94435ffb23fa18df8460a75e84348590c8ccb3dfc5",
     "nodes": 35,
     "skins": 6,
     "animations": [
@@ -1165,7 +1171,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -1314,7 +1323,7 @@
       ]
     ],
     "original_sha256": "608d0182ed4d1c0836fdf11e0f97533605da1157823d06739b7d87bc1cc91960",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "dwarf-priest-base",
@@ -1322,8 +1331,8 @@
     "url": "https://polyfork.dev/cdn/dwarf-priest-base.glb",
     "page": "https://polyfork.dev/asset/dwarf-priest-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2020256,
-    "sha256": "d2f7a8046c9f17ac30d440d7b66dbbd4ec3ffed76e33ce01d9acaf9bdf7dfb70",
+    "size": 2059664,
+    "sha256": "a5a10121141a80796f9d3cff48dc1433d6afd8af7d8231748ffa85119c4dbec1",
     "nodes": 40,
     "skins": 8,
     "animations": [
@@ -1361,7 +1370,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -1558,7 +1570,7 @@
       ]
     ],
     "original_sha256": "9d32724ecf9a8d6acfd8ba7e5435681526d93f768b962e2a6b737238096ce737",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "human-warrior-base",
@@ -1566,8 +1578,8 @@
     "url": "https://polyfork.dev/cdn/human-warrior-base.glb",
     "page": "https://polyfork.dev/asset/human-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2023148,
-    "sha256": "55dcc064e7b97d7ab341d345ed46f9e3cf961f077d704cf40f002d6e25196d48",
+    "size": 2062556,
+    "sha256": "e16b3edfd9cb5a968e9c99b1f8414b9a66a883f8d0abfd055b41beab0b584d2c",
     "nodes": 39,
     "skins": 10,
     "animations": [
@@ -1605,7 +1617,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -1850,7 +1865,7 @@
       ]
     ],
     "original_sha256": "e33f3418a1030cdcfbe4839141fa7ceccce30174db3a9b40aaac7bc97bd32a6a",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "human-knight-base",
@@ -1858,8 +1873,8 @@
     "url": "https://polyfork.dev/cdn/human-knight-base.glb",
     "page": "https://polyfork.dev/asset/human-knight-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2029172,
-    "sha256": "0ecc920f614120c3893dc4d9db872620a00749e42d20df801ca1a9ab67dcdee9",
+    "size": 2068580,
+    "sha256": "0a5c1884be6a2a67b604e5cdb525b3aec469b1b5f4630056338db5d5c65a403c",
     "nodes": 38,
     "skins": 9,
     "animations": [
@@ -1897,7 +1912,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -2118,7 +2136,7 @@
       ]
     ],
     "original_sha256": "ee1c71d92c20499f1594314ac551d2282d4b76d618e7dd6c72077f0b229225bc",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "fairy-tale-princess-base",
@@ -2126,8 +2144,8 @@
     "url": "https://polyfork.dev/cdn/fairy-tale-princess-base.glb",
     "page": "https://polyfork.dev/asset/fairy-tale-princess-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1869648,
-    "sha256": "6b44e750bf35fc6f8f83c62c6ac239224000a6f88f853c19d426c2ce987b5c7f",
+    "size": 1909052,
+    "sha256": "0becb2583669cf09f0dc95ea28a108a6178a5d93786ea66d6e56e207afc66c7d",
     "nodes": 29,
     "skins": 6,
     "animations": [
@@ -2165,7 +2183,10 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -2314,7 +2335,7 @@
       ]
     ],
     "original_sha256": "1d9d228b3041a095418e920a8eb845ca53d2f211d923529cae7a8c6fd044d0a5",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "goblin-2461c8",
@@ -2561,8 +2582,8 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1948596,
-    "sha256": "5ea6b533855e5112f995c075c4f7d660c44f3561868fc7d65f1e22c65d240bc4",
+    "size": 2079972,
+    "sha256": "f8e8c936bdd06cbf3abcfa8ead95e258a891bdb896b238ff43c3256e6a11f22a",
     "nodes": 41,
     "skins": 15,
     "animations": [
@@ -2600,7 +2621,17 @@
       "InspectCraft",
       "Study",
       "GuardShift",
-      "Greet"
+      "Greet",
+      "Jab",
+      "Cross",
+      "RoundKick",
+      "HeavyKick",
+      "SwordSweep",
+      "SwordBackcut",
+      "SwordThrust",
+      "Wade",
+      "Swim",
+      "TreadWater"
     ],
     "joints": [
       [
@@ -2965,7 +2996,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
   },
   {
     "id": "iridescent-treegolem-base",
@@ -3580,5 +3611,123 @@
       "tick"
     ],
     "joints": []
+  },
+  {
+    "id": "canvas-ridge-tent-f0df0d",
+    "file": "canvas-ridge-tent-f0df0d.glb",
+    "url": "https://polyfork.dev/cdn/canvas-ridge-tent-f0df0d.glb",
+    "page": "https://polyfork.dev/asset/canvas-ridge-tent-f0df0d",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 102636,
+    "sha256": "7d203c7736344c2e3ec31cf0da689381e107ccb135aafc613c44c58b8d6acafd",
+    "animations": [
+      "tick"
+    ],
+    "nodes": 10,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "canvas-wall-tent-de8a04",
+    "file": "canvas-wall-tent-de8a04.glb",
+    "url": "https://polyfork.dev/cdn/canvas-wall-tent-de8a04.glb",
+    "page": "https://polyfork.dev/asset/canvas-wall-tent-de8a04",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 95892,
+    "sha256": "25356c0473288b66828ad86e9c8631dc10b4c332cfdf3373f5a46e06f2e8ecb3",
+    "animations": [
+      "tick"
+    ],
+    "nodes": 10,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "heavy-timber-picnic-table-1ac060",
+    "file": "heavy-timber-picnic-table-1ac060.glb",
+    "url": "https://polyfork.dev/cdn/heavy-timber-picnic-table-1ac060.glb",
+    "page": "https://polyfork.dev/asset/heavy-timber-picnic-table-1ac060",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 74280,
+    "sha256": "b0fa9d2e4fb0331f18dd5cdd403ead79c30f72715ca804da20ce4bad1883d0ed",
+    "animations": [],
+    "nodes": 2,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "camp-kitchen-table-dfa2ab",
+    "file": "camp-kitchen-table-dfa2ab.glb",
+    "url": "https://polyfork.dev/cdn/camp-kitchen-table-dfa2ab.glb",
+    "page": "https://polyfork.dev/asset/camp-kitchen-table-dfa2ab",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 101988,
+    "sha256": "6f63ce48d9ab89cdc48689bee53771a84b8ae85573fba373b3987325454594e9",
+    "animations": [
+      "tick"
+    ],
+    "nodes": 12,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "camp-water-jug-1aba54",
+    "file": "camp-water-jug-1aba54.glb",
+    "url": "https://polyfork.dev/cdn/camp-water-jug-1aba54.glb",
+    "page": "https://polyfork.dev/asset/camp-water-jug-1aba54",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 81396,
+    "sha256": "76fb304c850373392b0d3964a670a497fea226a6b511ce967048a8d1aa25609d",
+    "animations": [],
+    "nodes": 6,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "camping-lantern-21d14b",
+    "file": "camping-lantern-21d14b.glb",
+    "url": "https://polyfork.dev/cdn/camping-lantern-21d14b.glb",
+    "page": "https://polyfork.dev/asset/camping-lantern-21d14b",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 110468,
+    "sha256": "679ec8b3c960e287c2cd30f2dba8923387ac5a94ea9f7b86487a8596e6d78912",
+    "animations": [],
+    "nodes": 8,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "cordwood-pile-b5229b",
+    "file": "cordwood-pile-b5229b.glb",
+    "url": "https://polyfork.dev/cdn/cordwood-pile-b5229b.glb",
+    "page": "https://polyfork.dev/asset/cordwood-pile-b5229b",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 63984,
+    "sha256": "d290cf25aa0f72430db1d461608638d97b35e541981cca4a16c5559d7943a01f",
+    "animations": [],
+    "nodes": 2,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
+  },
+  {
+    "id": "sleeping-bag-730d7d",
+    "file": "sleeping-bag-730d7d.glb",
+    "url": "https://polyfork.dev/cdn/sleeping-bag-730d7d.glb",
+    "page": "https://polyfork.dev/asset/sleeping-bag-730d7d",
+    "license": "Previously supplied Polyfork original archive; confirm licence edition before commercial release",
+    "size": 92040,
+    "sha256": "1b92187eb997aa9ac0807c90d9b45a20428552ca8ff7f7b99c923e658decfff1",
+    "animations": [],
+    "nodes": 2,
+    "skins": 0,
+    "joints": [],
+    "modifications": "Unmodified campsite asset"
   }
 ]
