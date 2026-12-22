@@ -542,8 +542,8 @@
     "url": "https://polyfork.dev/cdn/black-smith-base.glb",
     "page": "https://polyfork.dev/asset/black-smith-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1728836,
-    "sha256": "6bd2adbaeab30ba0c3e288f1c6fcde31536713d60b42ae96520d2e552dfdbf75",
+    "size": 1873356,
+    "sha256": "99ec9917b0081dc28b53e0db1870a14cc423a90ad9032dc904a51a19976a4601",
     "nodes": 32,
     "skins": 9,
     "animations": [
@@ -570,7 +570,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -791,7 +802,7 @@
       ]
     ],
     "original_sha256": "24689499d82076145599f556181acf1f71183bdd8cf838d329655187dfdd8155",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "human-mage-base",
@@ -799,8 +810,8 @@
     "url": "https://polyfork.dev/cdn/human-mage-base.glb",
     "page": "https://polyfork.dev/asset/human-mage-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1787740,
-    "sha256": "fc4619c1bd8393b4f020316449bf91c6845b8bf6cea7d1d387496cdf27582918",
+    "size": 1932260,
+    "sha256": "d0ea50ce522b08f7db5fadd853259974e758ea2f9238733e8cc06ccfae682520",
     "nodes": 38,
     "skins": 11,
     "animations": [
@@ -827,7 +838,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -1096,7 +1118,7 @@
       ]
     ],
     "original_sha256": "549a5d3352620365105d4927e6f4639578e2153eaa2dc84fcfb8e52c544660a7",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "gnome-warrior-base",
@@ -1104,8 +1126,8 @@
     "url": "https://polyfork.dev/cdn/gnome-warrior-base.glb",
     "page": "https://polyfork.dev/asset/gnome-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1843672,
-    "sha256": "eac111524528898cd833ec35a45660cc71154c177043846846e100b356f71a5b",
+    "size": 1988192,
+    "sha256": "bd423c8a3e35d9cb1bdc90fa7db3350a5ef888056a8000f33cae0ce827d3d7af",
     "nodes": 35,
     "skins": 6,
     "animations": [
@@ -1132,7 +1154,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -1281,7 +1314,7 @@
       ]
     ],
     "original_sha256": "608d0182ed4d1c0836fdf11e0f97533605da1157823d06739b7d87bc1cc91960",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "dwarf-priest-base",
@@ -1289,8 +1322,8 @@
     "url": "https://polyfork.dev/cdn/dwarf-priest-base.glb",
     "page": "https://polyfork.dev/asset/dwarf-priest-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1875736,
-    "sha256": "3af9231dbf8e8804f79f1b3ab02f4ba25f72acb83728c5c1a76f367659cb09a9",
+    "size": 2020256,
+    "sha256": "d2f7a8046c9f17ac30d440d7b66dbbd4ec3ffed76e33ce01d9acaf9bdf7dfb70",
     "nodes": 40,
     "skins": 8,
     "animations": [
@@ -1317,7 +1350,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -1514,7 +1558,7 @@
       ]
     ],
     "original_sha256": "9d32724ecf9a8d6acfd8ba7e5435681526d93f768b962e2a6b737238096ce737",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "human-warrior-base",
@@ -1522,8 +1566,8 @@
     "url": "https://polyfork.dev/cdn/human-warrior-base.glb",
     "page": "https://polyfork.dev/asset/human-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1878628,
-    "sha256": "6a1fed334a45bf2b709897d05b2305c531984e4b969de241db65a61fa19ca9c4",
+    "size": 2023148,
+    "sha256": "55dcc064e7b97d7ab341d345ed46f9e3cf961f077d704cf40f002d6e25196d48",
     "nodes": 39,
     "skins": 10,
     "animations": [
@@ -1550,7 +1594,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -1795,7 +1850,7 @@
       ]
     ],
     "original_sha256": "e33f3418a1030cdcfbe4839141fa7ceccce30174db3a9b40aaac7bc97bd32a6a",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "human-knight-base",
@@ -1803,8 +1858,8 @@
     "url": "https://polyfork.dev/cdn/human-knight-base.glb",
     "page": "https://polyfork.dev/asset/human-knight-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1884652,
-    "sha256": "518a40a4c9f1c828356e937614e32be62052d97a72be46785d85000f14b21ea9",
+    "size": 2029172,
+    "sha256": "0ecc920f614120c3893dc4d9db872620a00749e42d20df801ca1a9ab67dcdee9",
     "nodes": 38,
     "skins": 9,
     "animations": [
@@ -1831,7 +1886,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -2052,7 +2118,7 @@
       ]
     ],
     "original_sha256": "ee1c71d92c20499f1594314ac551d2282d4b76d618e7dd6c72077f0b229225bc",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "fairy-tale-princess-base",
@@ -2060,8 +2126,8 @@
     "url": "https://polyfork.dev/cdn/fairy-tale-princess-base.glb",
     "page": "https://polyfork.dev/asset/fairy-tale-princess-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1725128,
-    "sha256": "aad710607d3e8c0877b549c62f918a2c32db403c3eaccdde422a47fdc11a4996",
+    "size": 1869648,
+    "sha256": "6b44e750bf35fc6f8f83c62c6ac239224000a6f88f853c19d426c2ce987b5c7f",
     "nodes": 29,
     "skins": 6,
     "animations": [
@@ -2088,7 +2154,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -2237,7 +2314,7 @@
       ]
     ],
     "original_sha256": "1d9d228b3041a095418e920a8eb845ca53d2f211d923529cae7a8c6fd044d0a5",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "goblin-2461c8",
@@ -2484,8 +2561,8 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1804076,
-    "sha256": "3e2b79841c9cfdf8aa62b2102d438e415efa368ee2903097491cfd6f4aa3daf0",
+    "size": 1948596,
+    "sha256": "5ea6b533855e5112f995c075c4f7d660c44f3561868fc7d65f1e22c65d240bc4",
     "nodes": 41,
     "skins": 15,
     "animations": [
@@ -2512,7 +2589,18 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "StartWalk",
+      "StopWalk",
+      "PivotLeft",
+      "PivotRight",
+      "DrawSword",
+      "SheatheSword",
+      "Listen",
+      "InspectCraft",
+      "Study",
+      "GuardShift",
+      "Greet"
     ],
     "joints": [
       [
@@ -2877,7 +2965,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "iridescent-treegolem-base",
@@ -2998,14 +3086,16 @@
     "url": "https://polyfork.dev/cdn/forest-deer-fe648d.glb",
     "page": "https://polyfork.dev/asset/forest-deer-fe648d",
     "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
-    "size": 1423332,
-    "sha256": "9aa7e2c706a66ff9baef95b464c854e15e62830ad7911625741e6526424e9bb6",
+    "size": 1453904,
+    "sha256": "799ce50c61052fb31f3446d7fe808de3611c337cad9238d6ae8be5c55bcd982e",
     "nodes": 28,
     "skins": 1,
     "animations": [
       "Walk",
       "Idle",
-      "Run"
+      "Run",
+      "ForageLow",
+      "AlertLook"
     ],
     "joints": [
       [
@@ -3036,7 +3126,8 @@
         "RightHindHock",
         "RightHindFoot"
       ]
-    ]
+    ],
+    "modifications": " V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "forest-rabbit-ea2da0",
@@ -3044,14 +3135,16 @@
     "url": "https://polyfork.dev/cdn/forest-rabbit-ea2da0.glb",
     "page": "https://polyfork.dev/asset/forest-rabbit-ea2da0",
     "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
-    "size": 1216088,
-    "sha256": "f700ac3cc9b03fae5559bec4039fdff3434b25e3ff8839614b57938b1fadd6d9",
+    "size": 1246660,
+    "sha256": "f95aa6d660da9aaee57c0aaab65a4ada8a96a3b01cd9da03ea172cf7e503965e",
     "nodes": 28,
     "skins": 1,
     "animations": [
       "Walk",
       "Idle",
-      "Run"
+      "Run",
+      "ForageLow",
+      "AlertLook"
     ],
     "joints": [
       [
@@ -3082,7 +3175,8 @@
         "RightHindHock",
         "RightHindFoot"
       ]
-    ]
+    ],
+    "modifications": " V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "red-fox-5c3bc0",
@@ -3090,14 +3184,16 @@
     "url": "https://polyfork.dev/cdn/red-fox-5c3bc0.glb",
     "page": "https://polyfork.dev/asset/red-fox-5c3bc0",
     "license": "CC BY 4.0 (original free low-poly mesh from provided archive)",
-    "size": 1399480,
-    "sha256": "aae86226365f2b645867a76c9cb9aae67f98d4cae4b51f7736fb86eae0a23165",
+    "size": 1430048,
+    "sha256": "c4ea7d1bc197d0623707dbea29ba7dba755b3991217ccfc99c9d84219972404d",
     "nodes": 28,
     "skins": 1,
     "animations": [
       "Walk",
       "Idle",
-      "Run"
+      "Run",
+      "ForageLow",
+      "AlertLook"
     ],
     "joints": [
       [
@@ -3128,7 +3224,8 @@
         "RightHindHock",
         "RightHindFoot"
       ]
-    ]
+    ],
+    "modifications": " V2.1 D: original in-place skeletal transition/context clips; native animations retained."
   },
   {
     "id": "butterfly-base",
