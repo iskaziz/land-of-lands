@@ -93,3 +93,6 @@ Six original low-poly assets drawn from the user's supplied Polyfork archive: du
 
 ## v1.2 RC2 modifications
 The already included original Polyfork barrel, crate, planter, anvil, books and lantern meshes are reused in two playable interiors. New held book/cup meshes, architectural detail, and wildlife/lighting/audio behaviour are original code-generated additions. No new third-party model files are included in this version.
+
+### V2.1 D–F animation modifications
+Eight Polyfork humanoid models (blacksmith, mage, gnome, priest, warrior, knight, princess and assassin) retain their original geometry and animations and have original authored in-place transition, weapon handling and context animation clips. The deer, rabbit and fox have added original skeletal forage and alert clips. No source model was replaced; current binary hashes and clip lists are in the asset manifest.
