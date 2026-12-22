@@ -1,5 +1,4 @@
-LAND OF LANDS v2.0.0 — A–F development build (pre-RC)
-Extract all contents to the GitHub Pages publication root. Keep relative asset paths and .nojekyll.
-Do not upload the SOURCE archive to the published root. Preserve your known-working V1.9 build and existing Pages settings for rollback.
-Local saves remain at schema version 1. After deployment, open a fresh tab and verify startup, existing save, camera controls, combat and mobile touch.
-No production deployment has been performed.
+LAND OF LANDS v2.0.0 RC Final — 22 December 2026
+Extract full archive to GitHub Pages publication root, preserving assets directory and .nojekyll. Existing A–F site is compatible with a minimal update: upload assets/index-B-RgG2uP.js then replace root index.html. Keep older hashed JS/CSS for rollback and cached sessions. Retain the V2.0 A–F package.
+Save schema v1 unchanged. Verify live site and physical mobile devices following deployment.
+No production commit made: GitHub integration denied blob creation (HTTP 403).
