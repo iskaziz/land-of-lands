@@ -96,3 +96,6 @@ The already included original Polyfork barrel, crate, planter, anvil, books and 
 
 ### V2.1 D–F animation modifications
 Eight Polyfork humanoid models (blacksmith, mage, gnome, priest, warrior, knight, princess and assassin) retain their original geometry and animations and have original authored in-place transition, weapon handling and context animation clips. The deer, rabbit and fox have added original skeletal forage and alert clips. No source model was replaced; current binary hashes and clip lists are in the asset manifest.
+
+### V2.2 campsite and animation additions
+Original campsite assets from the supplied Polyfork campground kit: canvas-ridge-tent, canvas-wall-tent, heavy-timber-picnic-table, camp-kitchen-table, camp-water-jug, camping-lantern, cordwood-pile and sleeping-bag. Each is unchanged and credited in manifest.json. Eight existing humanoid models received original wading/swimming/treading clips, and the player received seven original unarmed and sword attack clips. Longsword geometry and inverse-kinematic handling are original LAND OF LANDS work. The exact commercial-use licence editions for the supplied archive must be reconfirmed before commercial release.
