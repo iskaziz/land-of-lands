@@ -2582,9 +2582,9 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2079972,
-    "sha256": "f8e8c936bdd06cbf3abcfa8ead95e258a891bdb896b238ff43c3256e6a11f22a",
-    "nodes": 41,
+    "size": 2290516,
+    "sha256": "3a990e7706c5e68e55f1a34d45ef1d7acc1844a2b342681d63ca1e224783242a",
+    "nodes": 43,
     "skins": 15,
     "animations": [
       "Idle",
@@ -2631,7 +2631,18 @@
       "SwordThrust",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "SwordRising",
+      "SwordOverhead",
+      "SwordCleave",
+      "Uppercut",
+      "SideKick",
+      "SpinningKick",
+      "AirSlash",
+      "AirCleave",
+      "AirPunch",
+      "FlyingKick",
+      "CombatGuard"
     ],
     "joints": [
       [
@@ -2996,7 +3007,11 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained.",
+    "rigging": {
+      "body": 671,
+      "garment-gloves": 219
+    }
   },
   {
     "id": "iridescent-treegolem-base",
