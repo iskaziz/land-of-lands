@@ -99,3 +99,6 @@ Eight Polyfork humanoid models (blacksmith, mage, gnome, priest, warrior, knight
 
 ### V2.2 campsite and animation additions
 Original campsite assets from the supplied Polyfork campground kit: canvas-ridge-tent, canvas-wall-tent, heavy-timber-picnic-table, camp-kitchen-table, camp-water-jug, camping-lantern, cordwood-pile and sleeping-bag. Each is unchanged and credited in manifest.json. Eight existing humanoid models received original wading/swimming/treading clips, and the player received seven original unarmed and sword attack clips. Longsword geometry and inverse-kinematic handling are original LAND OF LANDS work. The exact commercial-use licence editions for the supplied archive must be reconfirmed before commercial release.
+
+### V2.3 player rig and animation modifications
+The existing Polyfork human-assassin model gains two distal knuckle group joints, weighted into the existing body and gloves. Original mesh positions, indices, other character models and the original 45 player animation records are retained. Eleven original LAND OF LANDS animation clips and procedural hilt contact trajectories are added. Loot tokens, animation and sound feedback are original runtime-generated elements. No additional external animation or asset pack is introduced.
