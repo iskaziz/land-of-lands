@@ -2585,8 +2585,8 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2671548,
-    "sha256": "77c4fbea637370201861296717336ea6085d5fad5c9179f25ba936e9ce0b2cb7",
+    "size": 2789816,
+    "sha256": "b3b54465d952e7a8044e055e6e1ec9ad89818ebc9347d4d2e33c15617e8a2299",
     "nodes": 43,
     "skins": 15,
     "animations": [
@@ -2674,7 +2674,16 @@
       "GatherWood",
       "MineOre",
       "GatherHerb",
-      "FishCast"
+      "FishCast",
+      "ElbowStrike",
+      "HookKick",
+      "SwordDiagonal",
+      "SwordPommel",
+      "AxeBackhand",
+      "SpearSweep",
+      "DaggerFlurry",
+      "ShieldRiposte",
+      "GuardAdvance"
     ],
     "joints": [
       [
@@ -3039,7 +3048,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained. V2.8: new defence, weapon and enemy actions; original clips retained. V4.0: original gathering actions; original clips retained.",
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained. V2.8: new defence, weapon and enemy actions; original clips retained. V4.0: original gathering actions; original clips retained. V5.6: original alternate strike and guarded locomotion actions; original clips retained.",
     "rigging": {
       "body": 671,
       "garment-gloves": 219
