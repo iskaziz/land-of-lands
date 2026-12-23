@@ -111,3 +111,6 @@ Four original gathering animation clips appended to the retained human-assassin 
 
 ## V5.0 changes
 No GLB asset or animation data changes from V4.0. Existing crate meshes are reused for two collision-constrained movable props. Contact particle geometry, interface styling, scenic camera choreography and sparse synthesized music were authored for LAND OF LANDS. No additional external asset packs or audio tracks imported.
+
+## V5.6 changes
+Nine original skeletal animation records appended to human-assassin-base (eight alternate combat actions and one guarded advance). The retained model geometry, skin, original animation records and complete scene kit layout are unchanged. Original runtime-authored scenic surface water, snow-patch geometry and bounded atmosphere meshes supplement the credited Polyfork foliage. The Blender inspection is in docs/v56-blender-rig-audit.json. No external asset packs, textures or animation libraries were added.

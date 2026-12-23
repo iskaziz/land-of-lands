@@ -1,1 +1,1 @@
-LAND OF LANDS V5.0 RC Final candidate — upload all contents to GitHub Pages publishing root, preserving assets and .nojekyll. Retain browser local storage.
+LAND OF LANDS V5.6 Phase A/B. Copy the files and assets directory into the existing GitHub Pages publishing root. Keep a V5.0 backup. Existing local save key retained.
