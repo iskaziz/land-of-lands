@@ -1,1 +1,1 @@
-LAND OF LANDS V5.6 Phase A/B. Copy the files and assets directory into the existing GitHub Pages publishing root. Keep a V5.0 backup. Existing local save key retained.
+LAND OF LANDS V6.6 Phase E. Copy index.html, assets and support files to the GitHub Pages publishing root. Back up V6.2. Save key unchanged. The patch must be applied over V6.2 only. Remove the obsolete hashed JS only after verifying the new version.
