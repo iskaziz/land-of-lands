@@ -108,3 +108,6 @@ The existing Polyfork human-assassin model gains two distal knuckle group joints
 
 ## V4.0 changes
 Four original gathering animation clips appended to the retained human-assassin GLB; mesh geometry and original animation clips retained. New gathering tools, rain puddles, resource placement, stock and crafting logic, outfit material palettes, residence furnishings, seasonal material parameters and Journal UI authored for LAND OF LANDS. Existing Polyfork and other credited meshes reused for gathering nodes; no new third-party pack imported.
+
+## V5.0 changes
+No GLB asset or animation data changes from V4.0. Existing crate meshes are reused for two collision-constrained movable props. Contact particle geometry, interface styling, scenic camera choreography and sparse synthesized music were authored for LAND OF LANDS. No additional external asset packs or audio tracks imported.

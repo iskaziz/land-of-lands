@@ -1,1 +1,1 @@
-LAND OF LANDS V4.0 — upload the contents of this package to the GitHub Pages publishing root, preserving folder structure. Keep browser local storage.
+LAND OF LANDS V5.0 RC Final candidate — upload all contents to GitHub Pages publishing root, preserving assets and .nojekyll. Retain browser local storage.
