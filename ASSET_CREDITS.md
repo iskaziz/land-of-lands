@@ -102,3 +102,6 @@ Original campsite assets from the supplied Polyfork campground kit: canvas-ridge
 
 ### V2.3 player rig and animation modifications
 The existing Polyfork human-assassin model gains two distal knuckle group joints, weighted into the existing body and gloves. Original mesh positions, indices, other character models and the original 45 player animation records are retained. Eleven original LAND OF LANDS animation clips and procedural hilt contact trajectories are added. Loot tokens, animation and sound feedback are original runtime-generated elements. No additional external animation or asset pack is introduced.
+
+### V2.8 Phase I
+33 original skeletal clips added to existing human-assassin (25), goblin (3) and guardian (5) GLBs. Original nodes, meshes, skins and binary data retained. Original runtime-generated low-poly equipment, reinforcement accessories, visual projectiles and stowed equipment geometry; no new third-party packs.
