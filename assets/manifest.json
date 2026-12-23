@@ -2343,8 +2343,8 @@
     "url": "https://polyfork.dev/cdn/goblin-2461c8.glb",
     "page": "https://polyfork.dev/asset/goblin-2461c8",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1029412,
-    "sha256": "bfa781fc43ae874930f6a6715fc959531fee7ea0db265a02cc14c8f9f7110245",
+    "size": 1050552,
+    "sha256": "fd53102c86bcca4d2da21440c3b32653c93506b4980d50861ba50212b5f998ec",
     "nodes": 45,
     "skins": 6,
     "animations": [
@@ -2371,7 +2371,10 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "HitLeft",
+      "HitRight",
+      "HitRear"
     ],
     "joints": [
       [
@@ -2574,7 +2577,7 @@
       ]
     ],
     "original_sha256": "d1694b065cf39ab2af8cf563b4e36ba42b761e59ac4575eb5d948b81c12ce2a0",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.8: new defence, weapon and enemy actions; original clips retained."
   },
   {
     "id": "human-assassin-base",
@@ -2582,8 +2585,8 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2290516,
-    "sha256": "3a990e7706c5e68e55f1a34d45ef1d7acc1844a2b342681d63ca1e224783242a",
+    "size": 2671548,
+    "sha256": "77c4fbea637370201861296717336ea6085d5fad5c9179f25ba936e9ce0b2cb7",
     "nodes": 43,
     "skins": 15,
     "animations": [
@@ -2642,7 +2645,36 @@
       "AirCleave",
       "AirPunch",
       "FlyingKick",
-      "CombatGuard"
+      "CombatGuard",
+      "BlockHold",
+      "Parry",
+      "Riposte",
+      "DodgeLeft",
+      "DodgeRight",
+      "DodgeBack",
+      "DodgeForward",
+      "ShieldSlash",
+      "ShieldBash",
+      "AxeChop",
+      "AxeCrush",
+      "SpearJab",
+      "SpearLunge",
+      "DaggerCut",
+      "DaggerLunge",
+      "BowShot",
+      "BowDraw",
+      "StaffCast",
+      "StaffBurst",
+      "HitLeft",
+      "HitRight",
+      "HitRear",
+      "GuardStrafeLeft",
+      "GuardStrafeRight",
+      "GuardBackstep",
+      "GatherWood",
+      "MineOre",
+      "GatherHerb",
+      "FishCast"
     ],
     "joints": [
       [
@@ -3007,7 +3039,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained.",
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained. V2.8: new defence, weapon and enemy actions; original clips retained. V4.0: original gathering actions; original clips retained.",
     "rigging": {
       "body": 671,
       "garment-gloves": 219
@@ -3019,8 +3051,8 @@
     "url": "https://polyfork.dev/cdn/iridescent-treegolem-base.glb",
     "page": "https://polyfork.dev/asset/iridescent-treegolem-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1658068,
-    "sha256": "f24897e3359248ab11dd0d1e525d5fbf9885a5b0468f8a3a088fde9f25e1eb87",
+    "size": 1723764,
+    "sha256": "552175d069861cca7c140227ae1fc4e1c37b8dc6b580b65e9bb56b3d554ca9f9",
     "nodes": 26,
     "skins": 3,
     "animations": [
@@ -3047,7 +3079,12 @@
       "Sit",
       "Read",
       "Examine",
-      "Drink"
+      "Drink",
+      "GuardianSlam",
+      "GuardianSweep",
+      "HitLeft",
+      "HitRight",
+      "HitRear"
     ],
     "joints": [
       [
@@ -3124,7 +3161,7 @@
       ]
     ],
     "original_sha256": "101c54edac9f8c5c7d3f3200d42af69addbfeeef38dbd9d92675ed3d8967cbaf",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.8: new defence, weapon and enemy actions; original clips retained."
   },
   {
     "id": "forest-deer-fe648d",
