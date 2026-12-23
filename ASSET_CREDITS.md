@@ -105,3 +105,6 @@ The existing Polyfork human-assassin model gains two distal knuckle group joints
 
 ### V2.8 Phase I
 33 original skeletal clips added to existing human-assassin (25), goblin (3) and guardian (5) GLBs. Original nodes, meshes, skins and binary data retained. Original runtime-generated low-poly equipment, reinforcement accessories, visual projectiles and stowed equipment geometry; no new third-party packs.
+
+## V4.0 changes
+Four original gathering animation clips appended to the retained human-assassin GLB; mesh geometry and original animation clips retained. New gathering tools, rain puddles, resource placement, stock and crafting logic, outfit material palettes, residence furnishings, seasonal material parameters and Journal UI authored for LAND OF LANDS. Existing Polyfork and other credited meshes reused for gathering nodes; no new third-party pack imported.
