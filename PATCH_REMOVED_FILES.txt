@@ -1,2 +1,2 @@
-Optional cleanup after confirming V9 loads: delete only these old hashed files. Patch requires V8.0 baseline.
-assets/index-C74Nz2XL.js
+assets/index-CWIR9hh6.js
+assets/index-Nz5bciYg.css

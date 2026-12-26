@@ -1,2 +1,2 @@
-LAND OF LANDS V9.0 -- Production Values
-Back up your working site and export your checkpoint first. Extract this complete archive into the GitHub Pages publishing root, replacing index.html and keeping the assets directory and .nojekyll. This full package is independently deployable. Commit and wait for Pages deployment. Existing save schema v1 remains compatible at the same origin/path. The optional patch requires installed V8.0.
+LAND OF LANDS V10.0 -- Woodland Siege
+Back up V9.0 and export your checkpoint before deployment. Extract full archive into current GitHub Pages publishing root. Preserve assets/ paths and .nojekyll. Commit changes and allow Pages to deploy. Optional patch requires V9.0 WEB_UPLOAD. Local save schema v1 stays compatible.

@@ -128,3 +128,7 @@ Full original [Polyfork Campground Lake kit](https://polyfork.dev/asset/kit-camp
 - Trail botanical colonies, river reflection mesh, room furniture, sunlight surfaces and additive character performance created for LAND OF LANDS.
 - Additional Sound-generated night woodland and flowing river beds, crossfaded and level-normalised to 17-second MP3 loops; original audio generation files are private working inputs. The in-game mix uses gradual day/night/weather blending and a dedicated spatial river panner.
 - V9.0 resident animation: three tailored upper-body performance curves per supplied village character (21 action records), modifying rotation tracks only; all original meshes, rig topology, timings, named actions and translations retained.
+
+## V10.0 woodland arena villains
+- [Ember-Cracked Troll](https://polyfork.dev/asset/ashen-troll-312ae4) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Native mesh, rig, Idle/Walk/Run retained; ten original LAND OF LANDS attack, impact, reaction and defeat clips authored on its rig.
+- [Orc Berserker](https://polyfork.dev/asset/orc-berserker-base) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Native mesh, rig, Idle/Walk/Run retained; ten original LAND OF LANDS combat clips. Original/downloaded and modified file hashes recorded in manifest. No ES module source redistributed.
