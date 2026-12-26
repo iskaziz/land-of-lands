@@ -1,1 +1,2 @@
-LAND OF LANDS V6.6 Phase E. Copy index.html, assets and support files to the GitHub Pages publishing root. Back up V6.2. Save key unchanged. The patch must be applied over V6.2 only. Remove the obsolete hashed JS only after verifying the new version.
+LAND OF LANDS V8.0 -- Integrated Polish
+Back up your working site and export your checkpoint first. Extract this complete archive into the GitHub Pages publishing root, replacing index.html and keeping the assets directory and .nojekyll. This full package upgrades V6.6 or V7.0. Commit and wait for Pages deployment. Existing save schema v1 remains compatible at the same origin/path. This is a static build. Do not use the optional V7 patch on V6.6.
