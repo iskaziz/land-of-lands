@@ -2585,8 +2585,8 @@
     "url": "https://polyfork.dev/cdn/human-assassin-base.glb",
     "page": "https://polyfork.dev/asset/human-assassin-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 3103828,
-    "sha256": "2dd6dcab9c69e9a9a85f780fdd5d2e22055d1937256bab3be601550bf9901d3f",
+    "size": 3435100,
+    "sha256": "971d1e939eb97a4043a63c02e4e3abf9d1fa86b993a2582a26015a8b268371fb",
     "nodes": 43,
     "skins": 15,
     "animations": [
@@ -2693,7 +2693,30 @@
       "SwordDescendingCut",
       "AirSlash",
       "AirCleave",
-      "Riposte"
+      "Riposte",
+      "PalmFlurry",
+      "CrescentKick",
+      "TornadoKick",
+      "RisingKnee",
+      "AirDoubleKick",
+      "MeteorKick",
+      "SwordTwinCut",
+      "SwordCyclone",
+      "SwordVault",
+      "AirReverseCut",
+      "SwordComet",
+      "ShortSwordCut",
+      "ShortSwordThrust",
+      "TwinDaggerFlurry",
+      "TwinDaggerRush",
+      "BombToss",
+      "BombLob",
+      "FireBolt",
+      "FireBurst",
+      "IceBolt",
+      "IceNova",
+      "LightningBolt",
+      "LightningStorm"
     ],
     "joints": [
       [
@@ -3058,7 +3081,7 @@
       ]
     ],
     "original_sha256": "469d4328b903c1121742bb00e73a6979a945fc888b115430b6602894581dd03d",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained. V2.8: new defence, weapon and enemy actions; original clips retained. V4.0: original gathering actions; original clips retained. V5.6: original alternate strike and guarded locomotion actions; original clips retained. V7.0: 32 authored attack actions, including 10 new choreography options and timing-matched full-body guard/anticipation/contact/recovery.",
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained.; V2.3 distal knuckle skin deformation V2.3: expanded combat, guard and aerial action clips; native animations retained. V2.8: new defence, weapon and enemy actions; original clips retained. V4.0: original gathering actions; original clips retained. V5.6: original alternate strike and guarded locomotion actions; original clips retained. V7.0: 32 authored attack actions, including 10 new choreography options and timing-matched full-body guard/anticipation/contact/recovery. V10.4: 11 original seven-key full-body combo and aerial clips. V10.5: 12 original weapon-specific attack tracks.",
     "rigging": {
       "body": 671,
       "garment-gloves": 219
