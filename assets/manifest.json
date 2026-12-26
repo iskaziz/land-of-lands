@@ -542,8 +542,8 @@
     "url": "https://polyfork.dev/cdn/black-smith-base.glb",
     "page": "https://polyfork.dev/asset/black-smith-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1912764,
-    "sha256": "e11605c63ac459dea7e208d48d58b466ad183f518918ddd341cb08bdceb97718",
+    "size": 1920428,
+    "sha256": "7ddb63fdd5f5a4b78d44151bc9d552e2fa0718603b25dc7496bc51ddf0b7c301",
     "nodes": 32,
     "skins": 9,
     "animations": [
@@ -805,7 +805,7 @@
       ]
     ],
     "original_sha256": "24689499d82076145599f556181acf1f71183bdd8cf838d329655187dfdd8155",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "human-mage-base",
@@ -813,8 +813,8 @@
     "url": "https://polyfork.dev/cdn/human-mage-base.glb",
     "page": "https://polyfork.dev/asset/human-mage-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1971664,
-    "sha256": "c0c4e55408398735a09d8b5d7782598f6cdc9aaa6ab39198baefa97356d3c910",
+    "size": 1979328,
+    "sha256": "22f220141bfe6775cbbb9734db531cf4654f09d230106fb3dbc8eb2ec813d147",
     "nodes": 38,
     "skins": 11,
     "animations": [
@@ -1124,7 +1124,7 @@
       ]
     ],
     "original_sha256": "549a5d3352620365105d4927e6f4639578e2153eaa2dc84fcfb8e52c544660a7",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "gnome-warrior-base",
@@ -1132,8 +1132,8 @@
     "url": "https://polyfork.dev/cdn/gnome-warrior-base.glb",
     "page": "https://polyfork.dev/asset/gnome-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2027600,
-    "sha256": "54a7867b039cb0087bb88f94435ffb23fa18df8460a75e84348590c8ccb3dfc5",
+    "size": 2035264,
+    "sha256": "79b939a73d3d069b31ab471bdf8ee15ef2480a1d3e9de0dcb9832eef75d88622",
     "nodes": 35,
     "skins": 6,
     "animations": [
@@ -1323,7 +1323,7 @@
       ]
     ],
     "original_sha256": "608d0182ed4d1c0836fdf11e0f97533605da1157823d06739b7d87bc1cc91960",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "dwarf-priest-base",
@@ -1331,8 +1331,8 @@
     "url": "https://polyfork.dev/cdn/dwarf-priest-base.glb",
     "page": "https://polyfork.dev/asset/dwarf-priest-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2059664,
-    "sha256": "a5a10121141a80796f9d3cff48dc1433d6afd8af7d8231748ffa85119c4dbec1",
+    "size": 2067328,
+    "sha256": "3c1f3b1c5fc0448c7a975f93bf1223cd628fd362368a051a92350aa9020bc568",
     "nodes": 40,
     "skins": 8,
     "animations": [
@@ -1570,7 +1570,7 @@
       ]
     ],
     "original_sha256": "9d32724ecf9a8d6acfd8ba7e5435681526d93f768b962e2a6b737238096ce737",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "human-warrior-base",
@@ -1578,8 +1578,8 @@
     "url": "https://polyfork.dev/cdn/human-warrior-base.glb",
     "page": "https://polyfork.dev/asset/human-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2062556,
-    "sha256": "e16b3edfd9cb5a968e9c99b1f8414b9a66a883f8d0abfd055b41beab0b584d2c",
+    "size": 2070220,
+    "sha256": "8b7aa58afce127506641015ecee2b3f1c9141dd07fd1c2e98aaeabc37a5b316d",
     "nodes": 39,
     "skins": 10,
     "animations": [
@@ -1865,7 +1865,7 @@
       ]
     ],
     "original_sha256": "e33f3418a1030cdcfbe4839141fa7ceccce30174db3a9b40aaac7bc97bd32a6a",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "human-knight-base",
@@ -1873,8 +1873,8 @@
     "url": "https://polyfork.dev/cdn/human-knight-base.glb",
     "page": "https://polyfork.dev/asset/human-knight-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2068580,
-    "sha256": "0a5c1884be6a2a67b604e5cdb525b3aec469b1b5f4630056338db5d5c65a403c",
+    "size": 2076244,
+    "sha256": "99417798e19c742db0c9b801afd2a8a4fa86c303aecbd1d4c29c638bba7e180e",
     "nodes": 38,
     "skins": 9,
     "animations": [
@@ -2136,7 +2136,7 @@
       ]
     ],
     "original_sha256": "ee1c71d92c20499f1594314ac551d2282d4b76d618e7dd6c72077f0b229225bc",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "fairy-tale-princess-base",
@@ -2144,8 +2144,8 @@
     "url": "https://polyfork.dev/cdn/fairy-tale-princess-base.glb",
     "page": "https://polyfork.dev/asset/fairy-tale-princess-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1909052,
-    "sha256": "0becb2583669cf09f0dc95ea28a108a6178a5d93786ea66d6e56e207afc66c7d",
+    "size": 1916716,
+    "sha256": "6b427441e758219a934397d688269802b3c9c0e7b330cd763007093ccada55e4",
     "nodes": 29,
     "skins": 6,
     "animations": [
@@ -2335,7 +2335,7 @@
       ]
     ],
     "original_sha256": "1d9d228b3041a095418e920a8eb845ca53d2f211d923529cae7a8c6fd044d0a5",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
   },
   {
     "id": "goblin-2461c8",
