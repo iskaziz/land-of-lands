@@ -3093,8 +3093,8 @@
     "url": "https://polyfork.dev/cdn/iridescent-treegolem-base.glb",
     "page": "https://polyfork.dev/asset/iridescent-treegolem-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1723764,
-    "sha256": "552175d069861cca7c140227ae1fc4e1c37b8dc6b580b65e9bb56b3d554ca9f9",
+    "size": 1770764,
+    "sha256": "a986b1cfd96fa2afef9354dbb2146ca77aa76314f3fd3bd48b4bd2efcadb2966",
     "nodes": 26,
     "skins": 3,
     "animations": [
@@ -3126,7 +3126,10 @@
       "GuardianSweep",
       "HitLeft",
       "HitRight",
-      "HitRear"
+      "HitRear",
+      "MoonstoneQuake",
+      "MoonstoneCrush",
+      "MoonstoneArc"
     ],
     "joints": [
       [
@@ -3203,7 +3206,7 @@
       ]
     ],
     "original_sha256": "101c54edac9f8c5c7d3f3200d42af69addbfeeef38dbd9d92675ed3d8967cbaf",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.8: new defence, weapon and enemy actions; original clips retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.8: new defence, weapon and enemy actions; original clips retained. V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig."
   },
   {
     "id": "forest-deer-fe648d",
@@ -3846,8 +3849,8 @@
     "page": "https://polyfork.dev/asset/ashen-troll-312ae4",
     "license": "CC BY 4.0 (downloadable public mesh; credit retained)",
     "original_sha256": "d28ec82be28b49ad76e82e30fe419058e12ed380212977ded0e0083d2f681240",
-    "sha256": "5f579255d51160d90bac45ecff7f8cceb68a583877a5b3d99e4e38fe38142db4",
-    "size": 1562952,
+    "sha256": "1db9c65e3b40029172d6b657d9c8cbf47ae5d6915fa5103c93cc4fcb0cea6521",
+    "size": 1656156,
     "nodes": 25,
     "skins": 2,
     "animations": [
@@ -3863,7 +3866,13 @@
       "HitRight",
       "HitRear",
       "Hit",
-      "Defeat"
+      "Defeat",
+      "BrambleHammer",
+      "BrambleSweep",
+      "BrambleStomp",
+      "SovereignRend",
+      "SovereignCrater",
+      "SovereignStomp"
     ],
     "joints": [
       [
@@ -3915,7 +3924,7 @@
         "RightToeBase"
       ]
     ],
-    "modifications": "Original native mesh, skins and Idle/Walk/Run retained; 10 LAND OF LANDS authored combat, reaction and defeat clips."
+    "modifications": "Original native mesh, skins and Idle/Walk/Run retained; 10 LAND OF LANDS authored combat, reaction and defeat clips. V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig."
   },
   {
     "id": "orc-berserker-base",
@@ -4097,8 +4106,8 @@
     "url": "https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb",
     "page": "https://polyfork.dev/asset/salaryman-commuter-4170c1",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 4083476,
-    "sha256": "adf0cf8baf2d88c0de2f08c9fe70cd0c031dfd2a7fc8bd877f2228435e3323af",
+    "size": 4475132,
+    "sha256": "04c7f900b6ec4633b89c3e25f3919fa8321a2a262e79a508b5f11902b93b8477",
     "source_sha256": "a989a17612d5e2a7bb0224a42e21c3b96580c76b4e6e602d84c0b2cb275eb990",
     "nodes": 47,
     "skins": 6,
@@ -4295,7 +4304,7 @@
     "rigging": {
       "distalHandVertices": 456
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total)."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig."
   },
   {
     "id": "roster-syaz",
@@ -4303,8 +4312,8 @@
     "url": "https://polyfork.dev/cdn/young-director-base.glb",
     "page": "https://polyfork.dev/asset/young-director-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 4860084,
-    "sha256": "7082024b2d534eeb5bdf2625caee4749c951f2d73aada7cb5a71474e0fb752ee",
+    "size": 5251740,
+    "sha256": "3e1d7ad8e821bec23626629250975887f96b4b05b8e2a47788a4ddf066c08219",
     "source_sha256": "18549ae8f6880bd0138bf97c6068e1a3c6f059960c542b16cb5b5fa952b2d255",
     "nodes": 35,
     "skins": 9,
@@ -4489,7 +4498,7 @@
     "rigging": {
       "distalHandVertices": 745
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total)."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig."
   },
   {
     "id": "roster-fei",
@@ -4497,8 +4506,8 @@
     "url": "https://polyfork.dev/cdn/audience-gentleman-base.glb",
     "page": "https://polyfork.dev/asset/audience-gentleman-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5397404,
-    "sha256": "4a23a2c8c67d5084e2aa651e11efc779aa5d52699911725467e70f3bf7c53dcd",
+    "size": 5789064,
+    "sha256": "149ef344390bbee9c793a0bd06015d3ba64c5a5c65a8a1cd920d696c66dcbbab",
     "source_sha256": "d0fe06b49f24eede5492aa6af679e61586870d1a124fd2e9d1cc0ca0b1605c0b",
     "nodes": 33,
     "skins": 8,
@@ -4681,6 +4690,6 @@
     "rigging": {
       "distalHandVertices": 312
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total)."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig."
   }
 ]
