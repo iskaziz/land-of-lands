@@ -152,3 +152,29 @@ No new third-party models, recordings, UI, or music. The existing three attribut
 
 ## V14.0 — Citadel
 No new external assets were imported. Existing credited Polyfork models retain meshes, textures and bones. Original LAND OF LANDS weapon-specific and boss-specific skeletal clips authored through scripts/v140-author-weapon-boss.py; animation derivative hashes and clip names are recorded in the asset manifest. Three playable cutaway chamber scenes, flagstone textures, mosaics, stone portals, shrines, lighting and geometry are original runtime-authored assets. No new external music or recordings.
+
+## V15.0 — Ascendant
+No additional external assets or music. The 30 floor plans, stair geometry, stone patterns and inlays are original LAND OF LANDS runtime content. The existing licensed Polyfork character and creature meshes carry further original skeletal curve refinements (scripts/v150-polish-motion.py); the V14 contact key times and poses were retained. Source-model attribution remains unchanged and the derived binary hashes are in the updated manifest.
+
+## V16.0 — Stronghold
+No additional external assets or music. The 30 chamber furnishing pairs, original stair gait cycles and revised six signature combat performances per roster rig are original LAND OF LANDS additions. All inherited Polyfork meshes and textures remain credited; source and derivative hashes are recorded in the manifest. Hand-keyed animation generation is documented in scripts/v160-author-motion.py. 
+
+## V17.0 — Dragonfall
+17 new free, low-poly GLBs from the official Mythic Character Vault and Dragons Lair kits, CC BY 4.0. Original geometry, materials, and vendor locomotion preserved. Combat clips added by LAND OF LANDS to six humanoid and two dragon models; original source files and metadata retained in reference/v170-originals. Asset licence: https://creativecommons.org/licenses/by/4.0/.
+- Goblin Assassin by Polyfork (https://polyfork.dev/asset/goblin-assassin-f8d72b), CC BY 4.0
+- Goblin Berserker by Polyfork (https://polyfork.dev/asset/goblin-berserker-2b28c2), CC BY 4.0
+- Dryad Hunter by Polyfork (https://polyfork.dev/asset/dryad-hunter-093b74), CC BY 4.0
+- Elf Assassin by Polyfork (https://polyfork.dev/asset/elf-assassin-944f87), CC BY 4.0
+- Dragonborn Knight by Polyfork (https://polyfork.dev/asset/dragonborn-knight-9f16b1), CC BY 4.0
+- Dragonborn Berserker by Polyfork (https://polyfork.dev/asset/dragonborn-berserker-67ba6f), CC BY 4.0
+- Red Fire Dragon by Polyfork (https://polyfork.dev/asset/red-fire-dragon-ef296c), CC BY 4.0
+- Purple Flame Dragon by Polyfork (https://polyfork.dev/asset/purple-flame-dragon-72f7dd), CC BY 4.0
+- Ancient Dragon Skull by Polyfork (https://polyfork.dev/asset/ancient-dragon-skull-7be378), CC BY 4.0
+- Dragonfire Brazier by Polyfork (https://polyfork.dev/asset/dragonfire-brazier-6bc2ce), CC BY 4.0
+- Gold Hoard Mound by Polyfork (https://polyfork.dev/asset/gold-hoard-mound-d0a2be), CC BY 4.0
+- Glowing Crystal Cluster by Polyfork (https://polyfork.dev/asset/lair-crystal-column-877d1a), CC BY 4.0
+- Obsidian Fang Rock by Polyfork (https://polyfork.dev/asset/obsidian-fang-rock-67e326), CC BY 4.0
+- Iron Standing Brazier by Polyfork (https://polyfork.dev/asset/iron-standing-brazier-89d117), CC BY 4.0
+- Weapon Rack by Polyfork (https://polyfork.dev/asset/weapon-rack-962f74), CC BY 4.0
+- Iron-Banded Chest by Polyfork (https://polyfork.dev/asset/iron-banded-chest-64731f), CC BY 4.0
+- Straw Training Dummy by Polyfork (https://polyfork.dev/asset/straw-training-dummy-64eeb4), CC BY 4.0
