@@ -1,2 +1,2 @@
-LAND OF LANDS V10.0 -- Woodland Siege
-Back up V9.0 and export your checkpoint before deployment. Extract full archive into current GitHub Pages publishing root. Preserve assets/ paths and .nojekyll. Commit changes and allow Pages to deploy. Optional patch requires V9.0 WEB_UPLOAD. Local save schema v1 stays compatible.
+LAND OF LANDS v10.5 Village Forge
+Extract this ZIP at the published GitHub Pages root, replacing index.html and assets. Keep .nojekyll. For incremental patch from v10.4, follow PATCH_REMOVED_FILES.txt. Retain v10.4 rollback package. Do not upload source files to the static site.

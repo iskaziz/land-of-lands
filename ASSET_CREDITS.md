@@ -132,3 +132,6 @@ Full original [Polyfork Campground Lake kit](https://polyfork.dev/asset/kit-camp
 ## V10.0 woodland arena villains
 - [Ember-Cracked Troll](https://polyfork.dev/asset/ashen-troll-312ae4) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Native mesh, rig, Idle/Walk/Run retained; ten original LAND OF LANDS attack, impact, reaction and defeat clips authored on its rig.
 - [Orc Berserker](https://polyfork.dev/asset/orc-berserker-base) by [Polyfork](https://polyfork.dev), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Native mesh, rig, Idle/Walk/Run retained; ten original LAND OF LANDS combat clips. Original/downloaded and modified file hashes recorded in manifest. No ES module source redistributed.
+
+V10.5: 12 original player attack tracks authored for the retained Polyfork skeleton; original runtime-created forge weapons, projectiles, chain effects and trade interface. No third-party RPG art, UI, audio or animation assets imported.
+Original illustrated PNG equipment icons authored with scripts/v105-forge-icons.py; no external artwork.
