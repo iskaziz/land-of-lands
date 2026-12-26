@@ -1,2 +1,2 @@
-LAND OF LANDS v10.5 Village Forge
-Extract this ZIP at the published GitHub Pages root, replacing index.html and assets. Keep .nojekyll. For incremental patch from v10.4, follow PATCH_REMOVED_FILES.txt. Retain v10.4 rollback package. Do not upload source files to the static site.
+LAND OF LANDS v13.0 Grand Adventure Alpha
+Extract full WEB_UPLOAD and upload contents (not enclosing folder) to existing GitHub Pages publishing root. Keep .nojekyll. Commit/push and wait for Pages deployment. Existing local browser saves remain compatible.
