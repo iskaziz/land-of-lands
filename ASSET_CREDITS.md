@@ -149,3 +149,6 @@ No new external art, music, or meshes added. The three existing Polyfork roster 
 
 ## V11–V13 Grand Adventure
 No new third-party models, recordings, UI, or music. The existing three attributed Polyfork roster GLBs carry six further original seven-key skeletal clips per model, authored by scripts/v110-author-ascension.py. The source-model hashes remain recorded in the asset manifest; updated derivatives have new hashes. Original runtime chest geometry, inlays, reed colony meshes, water material refinements, UI and encounter rules are LAND OF LANDS additions. 
+
+## V14.0 — Citadel
+No new external assets were imported. Existing credited Polyfork models retain meshes, textures and bones. Original LAND OF LANDS weapon-specific and boss-specific skeletal clips authored through scripts/v140-author-weapon-boss.py; animation derivative hashes and clip names are recorded in the asset manifest. Three playable cutaway chamber scenes, flagstone textures, mosaics, stone portals, shrines, lighting and geometry are original runtime-authored assets. No new external music or recordings.

@@ -1,2 +1,2 @@
-LAND OF LANDS v13.0 Grand Adventure Alpha
-Extract full WEB_UPLOAD and upload contents (not enclosing folder) to existing GitHub Pages publishing root. Keep .nojekyll. Commit/push and wait for Pages deployment. Existing local browser saves remain compatible.
+LAND OF LANDS v14.0 PATCH (v13.0 baseline only)
+Remove files listed in PATCH_REMOVED_FILES.txt, then extract and upload changed files. If baseline is not v13.0 use complete WEB_UPLOAD. Existing saves compatible.
