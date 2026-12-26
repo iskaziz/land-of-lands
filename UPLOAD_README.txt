@@ -1,2 +1,2 @@
-LAND OF LANDS V8.0 -- Integrated Polish
-Back up your working site and export your checkpoint first. Extract this complete archive into the GitHub Pages publishing root, replacing index.html and keeping the assets directory and .nojekyll. This full package upgrades V6.6 or V7.0. Commit and wait for Pages deployment. Existing save schema v1 remains compatible at the same origin/path. This is a static build. Do not use the optional V7 patch on V6.6.
+LAND OF LANDS V9.0 -- Production Values
+Back up your working site and export your checkpoint first. Extract this complete archive into the GitHub Pages publishing root, replacing index.html and keeping the assets directory and .nojekyll. This full package is independently deployable. Commit and wait for Pages deployment. Existing save schema v1 remains compatible at the same origin/path. The optional patch requires installed V8.0.
