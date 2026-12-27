@@ -180,3 +180,24 @@ No additional external assets or music. The 30 chamber furnishing pairs, origina
 - Straw Training Dummy by Polyfork (https://polyfork.dev/asset/straw-training-dummy-64eeb4), CC BY 4.0
 
 V52: original project-authored StrideLand, CompanionSalute, RisingPalm and LanternReversal skeletal clips added to each of the three retained roster models. No new third-party asset packs or music added.
+
+## V54–58 modifications
+Roster Isk, Syaz and Fei: original SprintBrake, TurningElbow and LowGuardRiposte skeletal tracks. Red and purple Polyfork dragons: original DragonWingSurge tracks. Original mesh geometry, attribution and licence unchanged.
+
+### Manifest source reconciliation
+The links below are retained from the supplied asset register. They do not constitute independent verification of current licence editions.
+- duck-base: https://polyfork.dev/asset/duck-base — CC BY 4.0 (original free low-poly mesh from provided archive)
+- frog-base: https://polyfork.dev/asset/frog-base — CC BY 4.0 (original free low-poly mesh from provided archive)
+- reef-fish-base: https://polyfork.dev/asset/reef-fish-base — CC BY 4.0 (original free low-poly mesh from provided archive)
+- lily-pad-86edbb: https://polyfork.dev/asset/lily-pad-86edbb — CC BY 4.0 (original free low-poly mesh from provided archive)
+- library-book-stack-double-ce8d7f: https://polyfork.dev/asset/library-book-stack-double-ce8d7f — CC BY 4.0 (original free low-poly mesh from provided archive)
+- table-candle-lantern-a7b5af: https://polyfork.dev/asset/table-candle-lantern-a7b5af — CC BY 4.0 (original free low-poly mesh from provided archive)
+- canvas-ridge-tent-f0df0d: https://polyfork.dev/asset/canvas-ridge-tent-f0df0d — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- canvas-wall-tent-de8a04: https://polyfork.dev/asset/canvas-wall-tent-de8a04 — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- heavy-timber-picnic-table-1ac060: https://polyfork.dev/asset/heavy-timber-picnic-table-1ac060 — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- camp-kitchen-table-dfa2ab: https://polyfork.dev/asset/camp-kitchen-table-dfa2ab — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- camp-water-jug-1aba54: https://polyfork.dev/asset/camp-water-jug-1aba54 — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- camping-lantern-21d14b: https://polyfork.dev/asset/camping-lantern-21d14b — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- cordwood-pile-b5229b: https://polyfork.dev/asset/cordwood-pile-b5229b — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- sleeping-bag-730d7d: https://polyfork.dev/asset/sleeping-bag-730d7d — Previously supplied Polyfork original archive; confirm licence edition before commercial release
+- campground-lake-original-baked: https://polyfork.dev/kit/campground-lake-ad32b0 — CC BY 4.0 (user-supplied original Polyfork kit; retained attribution)
