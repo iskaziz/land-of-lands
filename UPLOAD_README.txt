@@ -1,2 +1,2 @@
-LAND OF LANDS v24.0 LIVING KINGDOM
-Upload all files at this archive root to the GitHub Pages publishing root. Retain .nojekyll. Do not nest the archive in an additional folder. Existing local saves are retained on the same origin. Hard refresh after Pages deployment.
+LAND OF LANDS v32.0 MASTER RELEASE CANDIDATE
+Extract the complete contents to the current GitHub Pages publishing root. Keep .nojekyll and retain your current website origin for local saves. Back up existing files first. Do not upload the enclosing ZIP itself. Remove older hashed JS/CSS only after testing. No live deployment has been performed.
