@@ -1,1 +1,2 @@
-assets/index-BPGgu8GE.js
+assets/index-Cz6X0avQ.css
+assets/index-XkPHaNCn.js
