@@ -4106,8 +4106,8 @@
     "url": "https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb",
     "page": "https://polyfork.dev/asset/salaryman-commuter-4170c1",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5239428,
-    "sha256": "bd59821cf92bbc3f72fc7f079bb1e749569bb6f4188cf561f6cdad44083a690d",
+    "size": 5337916,
+    "sha256": "8a51edef7193e2fc9e9e2cd9f47ca541dc34d9f7a3a54b0e78421faa0b5ef19d",
     "source_sha256": "a989a17612d5e2a7bb0224a42e21c3b96580c76b4e6e602d84c0b2cb275eb990",
     "nodes": 47,
     "skins": 6,
@@ -4318,7 +4318,7 @@
     "rigging": {
       "distalHandVertices": 456
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced."
   },
   {
     "id": "roster-syaz",
@@ -4326,8 +4326,8 @@
     "url": "https://polyfork.dev/cdn/young-director-base.glb",
     "page": "https://polyfork.dev/asset/young-director-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 6016256,
-    "sha256": "f24dbfaf5a8fb7119c47131159a76decef52430e0b81c221a928e811bb6cdab0",
+    "size": 6114940,
+    "sha256": "b0d3dde515691236809ccec36ad81e65fcf220a0ef8c3a7c3c5924cfdc0543db",
     "source_sha256": "18549ae8f6880bd0138bf97c6068e1a3c6f059960c542b16cb5b5fa952b2d255",
     "nodes": 35,
     "skins": 9,
@@ -4526,7 +4526,7 @@
     "rigging": {
       "distalHandVertices": 745
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced."
   },
   {
     "id": "roster-fei",
@@ -4534,8 +4534,8 @@
     "url": "https://polyfork.dev/cdn/audience-gentleman-base.glb",
     "page": "https://polyfork.dev/asset/audience-gentleman-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 6553504,
-    "sha256": "f987c4c2ef6c5053ce6a26be5c4a86573df7b24c2c6181b1025c6564e756e71f",
+    "size": 6652184,
+    "sha256": "d33a9b6367da3ee07e8e3de6e31311d7a9a5a7ac77c6434ad8b23d03822c2064",
     "source_sha256": "d0fe06b49f24eede5492aa6af679e61586870d1a124fd2e9d1cc0ca0b1605c0b",
     "nodes": 33,
     "skins": 8,
@@ -4732,7 +4732,7 @@
     "rigging": {
       "distalHandVertices": 312
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced."
   },
   {
     "id": "goblin-assassin-f8d72b",
