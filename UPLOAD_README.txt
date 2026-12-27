@@ -1,2 +1,2 @@
-LAND OF LANDS v32.0 MASTER RELEASE CANDIDATE
-Extract the complete contents to the current GitHub Pages publishing root. Keep .nojekyll and retain your current website origin for local saves. Back up existing files first. Do not upload the enclosing ZIP itself. Remove older hashed JS/CSS only after testing. No live deployment has been performed.
+LAND OF LANDS v52.0 DEFINITIVE CANDIDATE
+Extract all contents to the existing GitHub Pages publishing root. Preserve .nojekyll and the original website origin for saves. Back up currently published files first. Do not upload the enclosing ZIP. Retain rollback until live smoke checks pass. No live deployment made.

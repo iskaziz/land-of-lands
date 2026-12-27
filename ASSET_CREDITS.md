@@ -178,3 +178,5 @@ No additional external assets or music. The 30 chamber furnishing pairs, origina
 - Weapon Rack by Polyfork (https://polyfork.dev/asset/weapon-rack-962f74), CC BY 4.0
 - Iron-Banded Chest by Polyfork (https://polyfork.dev/asset/iron-banded-chest-64731f), CC BY 4.0
 - Straw Training Dummy by Polyfork (https://polyfork.dev/asset/straw-training-dummy-64eeb4), CC BY 4.0
+
+V52: original project-authored StrideLand, CompanionSalute, RisingPalm and LanternReversal skeletal clips added to each of the three retained roster models. No new third-party asset packs or music added.
