@@ -4106,8 +4106,8 @@
     "url": "https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb",
     "page": "https://polyfork.dev/asset/salaryman-commuter-4170c1",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5074076,
-    "sha256": "62a589a2458fda6f0183d188639a22fe6a4378a3f6182b0bcc7f4b59833814c8",
+    "size": 5239428,
+    "sha256": "bd59821cf92bbc3f72fc7f079bb1e749569bb6f4188cf561f6cdad44083a690d",
     "source_sha256": "a989a17612d5e2a7bb0224a42e21c3b96580c76b4e6e602d84c0b2cb275eb990",
     "nodes": 47,
     "skins": 6,
@@ -4252,7 +4252,19 @@
       "LanternArc",
       "CrownFall",
       "StairUp",
-      "StairDown"
+      "StairDown",
+      "ShieldAirRam",
+      "ShieldAirDrop",
+      "AxeAirReap",
+      "AxeAirCrash",
+      "SpearAirVault",
+      "SpearAirPierce",
+      "DaggerAirCross",
+      "DaggerAirDive",
+      "ShortSwordAirWheel",
+      "ShortSwordAirDrop",
+      "TwinDaggerAirStorm",
+      "TwinDaggerAirFinish"
     ],
     "joints": [
       "character",
@@ -4306,7 +4318,7 @@
     "rigging": {
       "distalHandVertices": 456
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
   },
   {
     "id": "roster-syaz",
@@ -4314,8 +4326,8 @@
     "url": "https://polyfork.dev/cdn/young-director-base.glb",
     "page": "https://polyfork.dev/asset/young-director-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5850672,
-    "sha256": "fd918a73bb60a465fdbf5f02de843d707ec8fdb1a5ad48f2d96b58eff7b7ae7a",
+    "size": 6016256,
+    "sha256": "f24dbfaf5a8fb7119c47131159a76decef52430e0b81c221a928e811bb6cdab0",
     "source_sha256": "18549ae8f6880bd0138bf97c6068e1a3c6f059960c542b16cb5b5fa952b2d255",
     "nodes": 35,
     "skins": 9,
@@ -4460,7 +4472,19 @@
       "LanternArc",
       "CrownFall",
       "StairUp",
-      "StairDown"
+      "StairDown",
+      "ShieldAirRam",
+      "ShieldAirDrop",
+      "AxeAirReap",
+      "AxeAirCrash",
+      "SpearAirVault",
+      "SpearAirPierce",
+      "DaggerAirCross",
+      "DaggerAirDive",
+      "ShortSwordAirWheel",
+      "ShortSwordAirDrop",
+      "TwinDaggerAirStorm",
+      "TwinDaggerAirFinish"
     ],
     "joints": [
       "animal-young-director",
@@ -4502,7 +4526,7 @@
     "rigging": {
       "distalHandVertices": 745
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
   },
   {
     "id": "roster-fei",
@@ -4510,8 +4534,8 @@
     "url": "https://polyfork.dev/cdn/audience-gentleman-base.glb",
     "page": "https://polyfork.dev/asset/audience-gentleman-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 6387996,
-    "sha256": "af3e5b793d5812a6f8ad75b3a60cfeefa5f6cf3a0583883edfb5fdc3d2c71877",
+    "size": 6553504,
+    "sha256": "f987c4c2ef6c5053ce6a26be5c4a86573df7b24c2c6181b1025c6564e756e71f",
     "source_sha256": "d0fe06b49f24eede5492aa6af679e61586870d1a124fd2e9d1cc0ca0b1605c0b",
     "nodes": 33,
     "skins": 8,
@@ -4656,7 +4680,19 @@
       "LanternArc",
       "CrownFall",
       "StairUp",
-      "StairDown"
+      "StairDown",
+      "ShieldAirRam",
+      "ShieldAirDrop",
+      "AxeAirReap",
+      "AxeAirCrash",
+      "SpearAirVault",
+      "SpearAirPierce",
+      "DaggerAirCross",
+      "DaggerAirDive",
+      "ShortSwordAirWheel",
+      "ShortSwordAirDrop",
+      "TwinDaggerAirStorm",
+      "TwinDaggerAirFinish"
     ],
     "joints": [
       "animal-audience-gentleman",
@@ -4696,7 +4732,7 @@
     "rigging": {
       "distalHandVertices": 312
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes."
   },
   {
     "id": "goblin-assassin-f8d72b",
@@ -6034,8 +6070,8 @@
     "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
     "credit": "Red Fire Dragon by Polyfork (https://polyfork.dev/asset/red-fire-dragon-ef296c), CC BY 4.0",
     "kit": "dragons-lair-dark-dragon-782570",
-    "size": 2696604,
-    "sha256": "3a7fa768a01cc4211aa1e9cd78690aaaa4b7163746ecfcb9c68655b44c6bbb9a",
+    "size": 2720004,
+    "sha256": "4cb52bf05b2b7df10e720af4ecf208bf4106b399828ccc40cf79973eabd3c675",
     "nodes": 35,
     "skins": 1,
     "animations": [
@@ -6051,7 +6087,8 @@
       "HitRear",
       "HitLeft",
       "HitRight",
-      "Defeat"
+      "Defeat",
+      "DragonDive"
     ],
     "joints": [
       "Hips",
@@ -6089,7 +6126,7 @@
       "RightWingHand"
     ],
     "original_sha256": "658b3452ecd7d622ccbdd146bccbc8873360396eeb0478963e24009bf12dd00a",
-    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved."
+    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes."
   },
   {
     "id": "purple-flame-dragon-72f7dd",
@@ -6099,8 +6136,8 @@
     "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
     "credit": "Purple Flame Dragon by Polyfork (https://polyfork.dev/asset/purple-flame-dragon-72f7dd), CC BY 4.0",
     "kit": "dragons-lair-dark-dragon-782570",
-    "size": 2163648,
-    "sha256": "76157824f16271abb21a81bd0d4b60cd0361a4bc087965b6c85edf230bb7b549",
+    "size": 2186236,
+    "sha256": "d967438a3c06e25ea5c62ced615f84960901328798a93e834a58ab3d0b7e8461",
     "nodes": 34,
     "skins": 1,
     "animations": [
@@ -6115,7 +6152,8 @@
       "HitRear",
       "HitLeft",
       "HitRight",
-      "Defeat"
+      "Defeat",
+      "DragonDive"
     ],
     "joints": [
       "Hips",
@@ -6152,7 +6190,7 @@
       "RightWingHand"
     ],
     "original_sha256": "e192f445b9c367911eb12e39551185951a1af49aabad65708f52efb2cd81d143",
-    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved."
+    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes."
   },
   {
     "id": "ancient-dragon-skull-7be378",
