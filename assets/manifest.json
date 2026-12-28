@@ -4113,8 +4113,8 @@
     "url": "https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb",
     "page": "https://polyfork.dev/asset/salaryman-commuter-4170c1",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5611400,
-    "sha256": "5be18c6ff54a444b619fcd43f6f2222b13e52a42b2430069b090c5cf93888674",
+    "size": 5635500,
+    "sha256": "bc7f8a2c18f2e19965a523400366d010a5919ed866f13bcfed28e36a5d30f31d",
     "source_sha256": "a989a17612d5e2a7bb0224a42e21c3b96580c76b4e6e602d84c0b2cb275eb990",
     "nodes": 47,
     "skins": 6,
@@ -4347,7 +4347,7 @@
     "rigging": {
       "distalHandVertices": 456
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V66\u201368 original NatureMend and ArcaneWard keyframes; original clips retained.  V78 original NatureBolt, VineSnare, ArcaneBolt and ArcaneBurst keyframes; original clips retained.  V83 original PivotHook, WheelKick, RidgeDraw and HighlandFell keyframes; original clips retained. V101 original presentation-only IskTrailSurvey keyframes; source mesh, skin and prior clips retained. V102 independent locomotion transitions: IskStartWalk, IskStopWalk, IskPivotLeft, IskPivotRight"
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V66\u201368 original NatureMend and ArcaneWard keyframes; original clips retained.  V78 original NatureBolt, VineSnare, ArcaneBolt and ArcaneBurst keyframes; original clips retained.  V83 original PivotHook, WheelKick, RidgeDraw and HighlandFell keyframes; original clips retained. V101 original presentation-only IskTrailSurvey keyframes; source mesh, skin and prior clips retained. V102 independent locomotion transitions: IskStartWalk, IskStopWalk, IskPivotLeft, IskPivotRight V107 refined cropped-hair contour, colour and normals; original animation/skin retained."
   },
   {
     "id": "roster-syaz",
