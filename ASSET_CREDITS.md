@@ -219,3 +219,11 @@ Three original manually authored upper-body idle animations appended to the reta
 
 ## V102–V104 Phase I additions
 Twelve original hero locomotion variants and seven original resident occupation gestures appended to ten existing glTF skeletons; all prior model geometry, materials, animation records, mesh skin and binary data retained. Original scenic ground meshes generated at runtime; no external assets or audio bytes changed. Existing third-party attribution applies; independent redistribution sign-off remains pending.
+
+## V105–V107 Phase II additions
+- Isk cropped-hair contour, vertex colours and normals revised on the existing skinned mesh; final runtime matte hair finish is isolated from clothing and face. Existing Polyfork-derived model attribution remains unchanged.
+- lantern-tower-encounter.mp3 — original 36-second instrumental generated with OpenAI Sound for LAND OF LANDS; edited into 35.5-second circular-crossfaded loop, mastered to approximately -20 LUFS and encoded as MP3. No existing musical work requested or reproduced. Existing original music and ambience bytes are unchanged.
+- Visual contact, encounter framing, crossfades and spatial impact routing are original code. Independent redistribution review remains pending.
+
+## V108–V110 Phase III
+No model, image, music or sound asset was added or modified. The existing manifest and attribution data are preserved; the V110 asset audit lists exact hashes and recorded declarations. Third-party source edition and licence verification remains a pre-publication acceptance gate.

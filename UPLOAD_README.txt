@@ -1,8 +1,14 @@
-# Phase I deployment and rollback (V102–V104)
-The final candidate is V104.0.0. Export your current save from the Pause menu and back up the existing publishing root. Extract the V104 WEB_UPLOAD ZIP into the publishing root with its relative assets folder and hidden .nojekyll file. Test on a private HTTP server first. V102 and V103 are separately tested intermediate builds; they are included for comparison and rollback, not cumulative patches.
+# LAND OF LANDS V110.0.0 — production candidate deployment
 
-Source: npm ci; npm test; npm run build; node scripts/verify-release.mjs dist. Keep the lockfile and original models. To recreate the preceding checkpoints, extract the exact V101 source archive (SHA-256 d61d32b70ec7f28679c8cda9fd251ceb81c85f74e53d1e6289c7feb92a56c716), overlay the corresponding v102 or v103 directory in the checkpoint source overlays package, then build. Both overlays were rebuilt and compared byte-for-byte with the checkpoint distributions (128 files each).
+## Candidate, not gold master
+The archive is an original game candidate. It has not been deployed to the live GitHub Pages site or other public host. Physical devices/controllers, uninterrupted tower playthrough, and independent third-party licence attestation remain mandatory acceptance gates.
 
-Browser QA: production build served locally on port 5402 for V102, 5403 for V103, and 5400 for V104. Scripts assume those ports. Before running tests, create the QA output folders shown in the scripts. Tests use deterministic scene setup, including teleport and simulated input, not a human playthrough.
+## Stage / rollback
+1. Back up the current deployed directory and retain the V107 web archive. Export important in-game checkpoints using the existing pause menu. Browser storage depends on origin; avoid moving users to a different origin without export/import.
+2. Extract WEB_UPLOAD into a clean staging directory on a static host. Preserve index.html, release.json, .nojekyll, assets/ and all included files; serve over HTTP(S), not file://. Use the same path prefix that will be used in production.
+3. Confirm release.json version 110.0.0 and manifest hash; verify load and correct MIME types (.js, .css, .json, .mp3 and GLB gzip). Do not apply a second gzip layer to .glb.gz. Ensure missing paths return HTTP errors rather than an index.html fallback.
+4. Run the staged acceptance matrix and a clean-profile plus V107-save upgrade on desktop and mobile. Confirm Isk's matte hair, camera controls, battle, controller pause and audio. Use private staging until third-party asset attribution/licensing is signed off.
+5. Publish only after approval. Swap the entire directory together (hashed bundles are version-specific); cache index.html/release.json with revalidation, immutable hashed JS/CSS where supported. Retain old files until rollback is no longer required. No service worker added.
+6. Rollback: replace the entire V110 directory with V107's verified archive. Save schema remains v1; export current and previous checkpoints before switching.
 
-Save keys, schema, gameplay and world footprint unchanged. Rollback to the prior exact build with backed-up save. No public deployment or GitHub push performed.
+Source: npm ci; npm test; npm run build; npm run verify:release; node scripts/v1100-release-audit.mjs. The source package contains QA documentation and actual tests. Prior phase checkpoints are independent source overlays relative to exact V107 source, not sequential patches.
