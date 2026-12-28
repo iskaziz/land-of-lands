@@ -542,8 +542,8 @@
     "url": "https://polyfork.dev/cdn/black-smith-base.glb",
     "page": "https://polyfork.dev/asset/black-smith-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1920428,
-    "sha256": "7ddb63fdd5f5a4b78d44151bc9d552e2fa0718603b25dc7496bc51ddf0b7c301",
+    "size": 1927028,
+    "sha256": "ec7ccb00f1d78d705e3eec478a1650fd44437ca1c739bddb1848e367af09cd98",
     "nodes": 32,
     "skins": 9,
     "animations": [
@@ -584,7 +584,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "BramQualityCheck"
     ],
     "joints": [
       [
@@ -805,7 +806,7 @@
       ]
     ],
     "original_sha256": "24689499d82076145599f556181acf1f71183bdd8cf838d329655187dfdd8155",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: BramQualityCheck"
   },
   {
     "id": "human-mage-base",
@@ -813,8 +814,8 @@
     "url": "https://polyfork.dev/cdn/human-mage-base.glb",
     "page": "https://polyfork.dev/asset/human-mage-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1979328,
-    "sha256": "22f220141bfe6775cbbb9734db531cf4654f09d230106fb3dbc8eb2ec813d147",
+    "size": 1985932,
+    "sha256": "965a1e4d9ce8fc229276609706dadfaad0ec6d14b4ce2162f69113d55e239aa0",
     "nodes": 38,
     "skins": 11,
     "animations": [
@@ -855,7 +856,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "ElowenFieldStudy"
     ],
     "joints": [
       [
@@ -1124,7 +1126,7 @@
       ]
     ],
     "original_sha256": "549a5d3352620365105d4927e6f4639578e2153eaa2dc84fcfb8e52c544660a7",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: ElowenFieldStudy"
   },
   {
     "id": "gnome-warrior-base",
@@ -1132,8 +1134,8 @@
     "url": "https://polyfork.dev/cdn/gnome-warrior-base.glb",
     "page": "https://polyfork.dev/asset/gnome-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2035264,
-    "sha256": "79b939a73d3d069b31ab471bdf8ee15ef2480a1d3e9de0dcb9832eef75d88622",
+    "size": 2041860,
+    "sha256": "c2c1d7f9881c110f07193a50baf5465d06de9282292b840095f8162c2f7ab3b9",
     "nodes": 35,
     "skins": 6,
     "animations": [
@@ -1174,7 +1176,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "PipReadyStance"
     ],
     "joints": [
       [
@@ -1323,7 +1326,7 @@
       ]
     ],
     "original_sha256": "608d0182ed4d1c0836fdf11e0f97533605da1157823d06739b7d87bc1cc91960",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: PipReadyStance"
   },
   {
     "id": "dwarf-priest-base",
@@ -1331,8 +1334,8 @@
     "url": "https://polyfork.dev/cdn/dwarf-priest-base.glb",
     "page": "https://polyfork.dev/asset/dwarf-priest-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2067328,
-    "sha256": "3c1f3b1c5fc0448c7a975f93bf1223cd628fd362368a051a92350aa9020bc568",
+    "size": 2073928,
+    "sha256": "ca7ab2f40ad14fefc44913d1272c8c213f6eac43f73b297ab865ea604a66e0a9",
     "nodes": 40,
     "skins": 8,
     "animations": [
@@ -1373,7 +1376,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "OrinQuietBlessing"
     ],
     "joints": [
       [
@@ -1570,7 +1574,7 @@
       ]
     ],
     "original_sha256": "9d32724ecf9a8d6acfd8ba7e5435681526d93f768b962e2a6b737238096ce737",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: OrinQuietBlessing"
   },
   {
     "id": "human-warrior-base",
@@ -1578,8 +1582,8 @@
     "url": "https://polyfork.dev/cdn/human-warrior-base.glb",
     "page": "https://polyfork.dev/asset/human-warrior-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2070220,
-    "sha256": "8b7aa58afce127506641015ecee2b3f1c9141dd07fd1c2e98aaeabc37a5b316d",
+    "size": 2076820,
+    "sha256": "e97f1039dbe5175d56eca01fe0a76f4edc2b2e14a794e6367ab4cb0f5716ebca",
     "nodes": 39,
     "skins": 10,
     "animations": [
@@ -1620,7 +1624,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "RheaMeasuredGuard"
     ],
     "joints": [
       [
@@ -1865,7 +1870,7 @@
       ]
     ],
     "original_sha256": "e33f3418a1030cdcfbe4839141fa7ceccce30174db3a9b40aaac7bc97bd32a6a",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: RheaMeasuredGuard"
   },
   {
     "id": "human-knight-base",
@@ -1873,8 +1878,8 @@
     "url": "https://polyfork.dev/cdn/human-knight-base.glb",
     "page": "https://polyfork.dev/asset/human-knight-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 2076244,
-    "sha256": "99417798e19c742db0c9b801afd2a8a4fa86c303aecbd1d4c29c638bba7e180e",
+    "size": 2082844,
+    "sha256": "1933732875e9b1fa7504f388020a43d325ce383f4d890bd2708aeabf512d84f5",
     "nodes": 38,
     "skins": 9,
     "animations": [
@@ -1915,7 +1920,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "AldenTrailWatch"
     ],
     "joints": [
       [
@@ -2136,7 +2142,7 @@
       ]
     ],
     "original_sha256": "ee1c71d92c20499f1594314ac551d2282d4b76d618e7dd6c72077f0b229225bc",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: AldenTrailWatch"
   },
   {
     "id": "fairy-tale-princess-base",
@@ -2144,8 +2150,8 @@
     "url": "https://polyfork.dev/cdn/fairy-tale-princess-base.glb",
     "page": "https://polyfork.dev/asset/fairy-tale-princess-base",
     "license": "CC BY 4.0 (public low-poly mesh; verify edition before public release)",
-    "size": 1916716,
-    "sha256": "6b427441e758219a934397d688269802b3c9c0e7b330cd763007093ccada55e4",
+    "size": 1923320,
+    "sha256": "928755f2fd27b84aaafd0f7f7d9c695ea3f8c3e6b1eca5aa1f88c639f960cf1f",
     "nodes": 29,
     "skins": 6,
     "animations": [
@@ -2186,7 +2192,8 @@
       "Greet",
       "Wade",
       "Swim",
-      "TreadWater"
+      "TreadWater",
+      "LioraInspectBloom"
     ],
     "joints": [
       [
@@ -2335,7 +2342,7 @@
       ]
     ],
     "original_sha256": "1d9d228b3041a095418e920a8eb845ca53d2f211d923529cae7a8c6fd044d0a5",
-    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained."
+    "modifications": "Retained native locomotion, revised authored full-body combat, jump, landing and occupation gestures. Added original Sit, Read, Examine and Drink clips. V2.1 D: original in-place skeletal transition/context clips; native animations retained. V2.2: original combat and water traversal clips; native animations retained. V9.0: individual greeting, speaking and listening skeletal rotation curves; original mesh, skeleton and timing retained. V104 original occupation gesture: LioraInspectBloom"
   },
   {
     "id": "goblin-2461c8",
@@ -4106,8 +4113,8 @@
     "url": "https://polyfork.dev/cdn/salaryman-commuter-4170c1.glb",
     "page": "https://polyfork.dev/asset/salaryman-commuter-4170c1",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 5435212,
-    "sha256": "1fb146940c634310d4924837cc0ef113dc66468062c289e2884044176f5827a1",
+    "size": 5611400,
+    "sha256": "5be18c6ff54a444b619fcd43f6f2222b13e52a42b2430069b090c5cf93888674",
     "source_sha256": "a989a17612d5e2a7bb0224a42e21c3b96580c76b4e6e602d84c0b2cb275eb990",
     "nodes": 47,
     "skins": 6,
@@ -4271,7 +4278,22 @@
       "LanternReversal",
       "SprintBrake",
       "TurningElbow",
-      "LowGuardRiposte"
+      "LowGuardRiposte",
+      "NatureMend",
+      "ArcaneWard",
+      "NatureBolt",
+      "VineSnare",
+      "ArcaneBolt",
+      "ArcaneBurst",
+      "PivotHook",
+      "WheelKick",
+      "RidgeDraw",
+      "HighlandFell",
+      "IskTrailSurvey",
+      "IskStartWalk",
+      "IskStopWalk",
+      "IskPivotLeft",
+      "IskPivotRight"
     ],
     "joints": [
       "character",
@@ -4325,7 +4347,7 @@
     "rigging": {
       "distalHandVertices": 456
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V66\u201368 original NatureMend and ArcaneWard keyframes; original clips retained.  V78 original NatureBolt, VineSnare, ArcaneBolt and ArcaneBurst keyframes; original clips retained.  V83 original PivotHook, WheelKick, RidgeDraw and HighlandFell keyframes; original clips retained. V101 original presentation-only IskTrailSurvey keyframes; source mesh, skin and prior clips retained. V102 independent locomotion transitions: IskStartWalk, IskStopWalk, IskPivotLeft, IskPivotRight"
   },
   {
     "id": "roster-syaz",
@@ -4333,8 +4355,8 @@
     "url": "https://polyfork.dev/cdn/young-director-base.glb",
     "page": "https://polyfork.dev/asset/young-director-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 6212208,
-    "sha256": "3441f593a712b68792fddcc09f7cdc3fbdae88debb7e49b9945647cf08e1d0c4",
+    "size": 6388348,
+    "sha256": "52f31f7f066f284c7e2c3339e5f4e949144c3c70daf34b45872ea919a59c303a",
     "source_sha256": "18549ae8f6880bd0138bf97c6068e1a3c6f059960c542b16cb5b5fa952b2d255",
     "nodes": 35,
     "skins": 9,
@@ -4498,7 +4520,22 @@
       "LanternReversal",
       "SprintBrake",
       "TurningElbow",
-      "LowGuardRiposte"
+      "LowGuardRiposte",
+      "NatureMend",
+      "ArcaneWard",
+      "NatureBolt",
+      "VineSnare",
+      "ArcaneBolt",
+      "ArcaneBurst",
+      "PivotHook",
+      "WheelKick",
+      "RidgeDraw",
+      "HighlandFell",
+      "SyazCuriousGlance",
+      "SyazStartWalk",
+      "SyazStopWalk",
+      "SyazPivotLeft",
+      "SyazPivotRight"
     ],
     "joints": [
       "animal-young-director",
@@ -4540,7 +4577,7 @@
     "rigging": {
       "distalHandVertices": 745
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V66\u201368 original NatureMend and ArcaneWard keyframes; original clips retained.  V78 original NatureBolt, VineSnare, ArcaneBolt and ArcaneBurst keyframes; original clips retained.  V83 original PivotHook, WheelKick, RidgeDraw and HighlandFell keyframes; original clips retained. V101 original presentation-only SyazCuriousGlance keyframes; source mesh, skin and prior clips retained. V102 independent locomotion transitions: SyazStartWalk, SyazStopWalk, SyazPivotLeft, SyazPivotRight"
   },
   {
     "id": "roster-fei",
@@ -4548,8 +4585,8 @@
     "url": "https://polyfork.dev/cdn/audience-gentleman-base.glb",
     "page": "https://polyfork.dev/asset/audience-gentleman-base",
     "license": "CC BY 4.0 (Polyfork; colour modifications and animation retargeting by LAND OF LANDS)",
-    "size": 6749452,
-    "sha256": "216606290fb25b970471cdfc1838fbdf0b0e160d6ad6b156ac18df7ae908dc6e",
+    "size": 6925584,
+    "sha256": "4ab60b45cd2fe2c82c5e43646cd5956d74e766d045fab2e0ffa8b151b7861b8a",
     "source_sha256": "d0fe06b49f24eede5492aa6af679e61586870d1a124fd2e9d1cc0ca0b1605c0b",
     "nodes": 33,
     "skins": 8,
@@ -4713,7 +4750,22 @@
       "LanternReversal",
       "SprintBrake",
       "TurningElbow",
-      "LowGuardRiposte"
+      "LowGuardRiposte",
+      "NatureMend",
+      "ArcaneWard",
+      "NatureBolt",
+      "VineSnare",
+      "ArcaneBolt",
+      "ArcaneBurst",
+      "PivotHook",
+      "WheelKick",
+      "RidgeDraw",
+      "HighlandFell",
+      "FeiSteadyBreath",
+      "FeiStartWalk",
+      "FeiStopWalk",
+      "FeiPivotLeft",
+      "FeiPivotRight"
     ],
     "joints": [
       "animal-audience-gentleman",
@@ -4753,7 +4805,7 @@
     "rigging": {
       "distalHandVertices": 312
     },
-    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained."
+    "modifications": "V10.8: six original hero-signature seven-key full-body animations, retargeted roster and distal hand weights from v10.7. V11.0: six original seven-key combination animations (139 clips total). V14: weapon-specific nine-key choreography or individual boss clips authored on existing rig. V15 motion polish: preserved authored contact keys; eased 36fps shortest-arc skeletal curves. V16 bespoke gait: two authored stair cycles and six signature attack performances. V20 original airborne combat keyframes. V24 ground contact and recovery choreography; existing clips replaced. V33\u201335 original stride landing, greeting and recovery strikes; original clips retained.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V66\u201368 original NatureMend and ArcaneWard keyframes; original clips retained.  V78 original NatureBolt, VineSnare, ArcaneBolt and ArcaneBurst keyframes; original clips retained.  V83 original PivotHook, WheelKick, RidgeDraw and HighlandFell keyframes; original clips retained. V101 original presentation-only FeiSteadyBreath keyframes; source mesh, skin and prior clips retained. V102 independent locomotion transitions: FeiStartWalk, FeiStopWalk, FeiPivotLeft, FeiPivotRight"
   },
   {
     "id": "goblin-assassin-f8d72b",
@@ -6091,8 +6143,8 @@
     "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
     "credit": "Red Fire Dragon by Polyfork (https://polyfork.dev/asset/red-fire-dragon-ef296c), CC BY 4.0",
     "kit": "dragons-lair-dark-dragon-782570",
-    "size": 2740556,
-    "sha256": "d274f37fb098a3cbb97e9f1573907b6b28ccc92f7ab8f6fd1891a189803adb81",
+    "size": 2761108,
+    "sha256": "4741bddf92078f412b1d6ce09a49aedda219e4f85abefd763424ef1237eaf559",
     "nodes": 35,
     "skins": 1,
     "animations": [
@@ -6110,7 +6162,8 @@
       "HitRight",
       "Defeat",
       "DragonDive",
-      "DragonWingSurge"
+      "DragonWingSurge",
+      "EmberwingPounce"
     ],
     "joints": [
       "Hips",
@@ -6148,7 +6201,7 @@
       "RightWingHand"
     ],
     "original_sha256": "658b3452ecd7d622ccbdd146bccbc8873360396eeb0478963e24009bf12dd00a",
-    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained."
+    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V100 original distinct dragon skeletal keyframes; original clips retained."
   },
   {
     "id": "purple-flame-dragon-72f7dd",
@@ -6158,8 +6211,8 @@
     "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
     "credit": "Purple Flame Dragon by Polyfork (https://polyfork.dev/asset/purple-flame-dragon-72f7dd), CC BY 4.0",
     "kit": "dragons-lair-dark-dragon-782570",
-    "size": 2206168,
-    "sha256": "31ac93acd3ee0f6d147beb08d98b331f2e83fa86e25d13f826a6db886a312973",
+    "size": 2226104,
+    "sha256": "c7aad02a5fc2ef442ac5fe6228af27649712acb5dc81a6cc02b977ac4cf77c5a",
     "nodes": 34,
     "skins": 1,
     "animations": [
@@ -6176,7 +6229,8 @@
       "HitRight",
       "Defeat",
       "DragonDive",
-      "DragonWingSurge"
+      "DragonWingSurge",
+      "VesperaxisRake"
     ],
     "joints": [
       "Hips",
@@ -6213,7 +6267,7 @@
       "RightWingHand"
     ],
     "original_sha256": "e192f445b9c367911eb12e39551185951a1af49aabad65708f52efb2cd81d143",
-    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained."
+    "modifications": "V17 original hand-keyed combat actions; vendor geometry and locomotion preserved. V20 original airborne combat keyframes.  V54\u201358 original sprint braking, elbow, blade and dragon wing choreography; original clips retained.  V100 original distinct dragon skeletal keyframes; original clips retained."
   },
   {
     "id": "ancient-dragon-skull-7be378",
