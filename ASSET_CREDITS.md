@@ -201,3 +201,21 @@ The links below are retained from the supplied asset register. They do not const
 - cordwood-pile-b5229b: https://polyfork.dev/asset/cordwood-pile-b5229b — Previously supplied Polyfork original archive; confirm licence edition before commercial release
 - sleeping-bag-730d7d: https://polyfork.dev/asset/sleeping-bag-730d7d — Previously supplied Polyfork original archive; confirm licence edition before commercial release
 - campground-lake-original-baked: https://polyfork.dev/kit/campground-lake-ad32b0 — CC BY 4.0 (user-supplied original Polyfork kit; retained attribution)
+
+### V75 original animation adaptations
+NatureMend and ArcaneWard original keyframes appended to the three existing roster rigs; all source asset attributions and prior named clips retained. No new external models or audio.
+\nV80: Four additional original spell motion clips on each roster rig; all V75 named animations preserved. Original V80 homestead decorations and spell particles are procedural geometry.
+
+## V95 Masterwork Candidate
+Original V83 skeletal keyframe additions (PivotHook, WheelKick, RidgeDraw, HighlandFell) on all three retained roster models; twelve appended animation instances, no new third-party model, music or texture asset. V89 festival pennants and V85 water surface ripples are generated original geometry. Existing Polyfork credits and licence declarations retained; independent edition/licence sign-off is pending. The existing ambient audio assets were retained without new music generation.
+
+### V100 additions
+- fernleaf-theme.mp3 — original 42-second instrumental generated with OpenAI Sound for LAND OF LANDS, edited with fades and encoded from its generated WAV. No pre-existing musical theme was requested or used.
+- Red fire dragon and purple flame dragon: append-only original skeletal animations EmberwingPounce and VesperaxisRake; original Polyfork geometry, clips, attribution and licensing remain intact.
+- Seasonal vignettes are original simple geometry and use existing material helpers.
+
+## V101 craftsmanship candidate
+Three original manually authored upper-body idle animations appended to the retained Isk, Syaz and Fei models; prior attribution and asset licence declarations remain unchanged. Fern, reed and heath compositions are original generated mesh geometry. Existing Sound-generated music and all audio asset bytes retained; only the audio routing/mix changed. Independent third-party licence attestation remains pending.
+
+## V102–V104 Phase I additions
+Twelve original hero locomotion variants and seven original resident occupation gestures appended to ten existing glTF skeletons; all prior model geometry, materials, animation records, mesh skin and binary data retained. Original scenic ground meshes generated at runtime; no external assets or audio bytes changed. Existing third-party attribution applies; independent redistribution sign-off remains pending.
