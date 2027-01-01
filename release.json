@@ -1,9 +1,9 @@
 {
   "project": "LAND OF LANDS",
-  "version": "120.0.0",
-  "phase": "V119\u2013V120 \u2014 Contact presentation, camera, touch and performance",
+  "version": "125.0.0",
+  "phase": "V125 \u2014 production consolidation and tower progression audit",
   "status": "production-release-candidate",
-  "baseline": "118.0.0",
+  "baseline": "124.0.0",
   "saveSchema": 1,
   "manifestSHA256": "86d4c4cc75468cfab926064a9d6d8e913001672da3511fe9c413997ae3586b41",
   "physicalDeviceAcceptance": "pending",
