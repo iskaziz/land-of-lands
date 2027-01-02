@@ -1,11 +1,11 @@
 {
   "project": "LAND OF LANDS",
-  "version": "125.0.0",
-  "phase": "V125 \u2014 production consolidation and tower progression audit",
+  "version": "132.0.0",
+  "phase": "V130\u2013V132 \u2014 asset integrity, Recast shadow navigation and companion perception",
   "status": "production-release-candidate",
-  "baseline": "124.0.0",
+  "baseline": "129.0.0",
   "saveSchema": 1,
-  "manifestSHA256": "86d4c4cc75468cfab926064a9d6d8e913001672da3511fe9c413997ae3586b41",
+  "manifestSHA256": "cf520cdd37a4fe8150f088bafe73119413abc2a0e1f9808fcb384751b135bc54",
   "physicalDeviceAcceptance": "pending",
   "independentLicenceVerification": "pending",
   "publicDeployment": "not performed"
